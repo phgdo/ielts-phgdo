@@ -1,0 +1,88 @@
+import { VocabTopic } from '../types';
+
+export const VOCAB_TOPICS: VocabTopic[] = [
+  {
+    id: 'v-basic-adj',
+    level: 'basic',
+    title: 'Tính từ & Mô tả cơ bản',
+    description: 'Từ vựng Cơ bản • Bài 1: Các tính từ thông dụng mô tả người, vật, thời tiết.',
+    words: [
+      { id: 'w1', word: 'famous', ipa: '/ˈfeɪ.məs/', pos: 'adj', meaning: 'nổi tiếng', example: 'Hanoi is famous for its street food.', collocation: 'be famous for' },
+      { id: 'w2', word: 'terrible', ipa: '/ˈter.ə.bəl/', pos: 'adj', meaning: 'tồi tệ, kinh khủng', example: 'The weather was terrible yesterday.', collocation: 'terrible weather' },
+      { id: 'w3', word: 'clever', ipa: '/ˈklev.ər/', pos: 'adj', meaning: 'thông minh, lanh lợi', example: 'That is a clever idea to save time.', collocation: 'a clever solution' },
+      { id: 'w4', word: 'unlucky', ipa: '/ʌnˈlʌk.i/', pos: 'adj', meaning: 'không may mắn', example: 'He was unlucky to miss the last train.' },
+      { id: 'w5', word: 'lazy', ipa: '/ˈleɪ.zi/', pos: 'adj', meaning: 'lười biếng', example: 'Don’t be lazy if you want to improve your English.' },
+      { id: 'w6', word: 'special', ipa: '/ˈspeʃ.əl/', pos: 'adj', meaning: 'đặc biệt', example: 'Today is a special occasion for our family.' },
+    ],
+  },
+  {
+    id: 'v-basic-family-daily',
+    level: 'basic',
+    title: 'Gia đình & Hoạt động hàng ngày',
+    description: 'Từ vựng Cơ bản • Bài 3–4: Thói quen, công việc nhà và các mối quan hệ.',
+    words: [
+      { id: 'w7', word: 'routine', ipa: '/ruːˈtiːn/', pos: 'n', meaning: 'thói quen hàng ngày', example: 'My morning routine starts at 6:30 a.m.', collocation: 'daily routine' },
+      { id: 'w8', word: 'relative', ipa: '/ˈrel.ə.tɪv/', pos: 'n', meaning: 'họ hàng, người thân', example: 'We visit our relatives during Tet holiday.', collocation: 'close relative' },
+      { id: 'w9', word: 'housework', ipa: '/ˈhaʊs.wɜːk/', pos: 'n', meaning: 'việc nhà', example: 'Sharing housework helps reduce family stress.', collocation: 'do the housework' },
+      { id: 'w10', word: 'prepare', ipa: '/prɪˈpeər/', pos: 'v', meaning: 'chuẩn bị', example: 'My mother prepares breakfast every morning.', collocation: 'prepare for' },
+      { id: 'w11', word: 'relax', ipa: '/rɪˈlæks/', pos: 'v', meaning: 'thư giãn, nghỉ ngơi', example: 'I listen to music to relax after work.' },
+      { id: 'w12', word: 'generous', ipa: '/ˈdʒen.ər.əs/', pos: 'adj', meaning: 'hào phóng, rộng lượng', example: 'My uncle is very generous to everyone.' },
+    ],
+  },
+  {
+    id: 'v-basic-tech-work',
+    level: 'basic',
+    title: 'Công việc & Công nghệ cơ bản',
+    description: 'Từ vựng Cơ bản • Bài 9–10: Môi trường làm việc, thiết bị số và học tập.',
+    words: [
+      { id: 'w13', word: 'colleague', ipa: '/ˈkɒl.iːɡ/', pos: 'n', meaning: 'đồng nghiệp', example: 'My colleagues are friendly and supportive.' },
+      { id: 'w14', word: 'deadline', ipa: '/ˈded.laɪn/', pos: 'n', meaning: 'hạn chót', example: 'We must finish the project before the deadline.', collocation: 'meet a deadline' },
+      { id: 'w15', word: 'device', ipa: '/dɪˈvaɪs/', pos: 'n', meaning: 'thiết bị', example: 'Smartphones are the most popular digital devices.', collocation: 'electronic device' },
+      { id: 'w16', word: 'convenient', ipa: '/kənˈviː.ni.ənt/', pos: 'adj', meaning: 'tiện lợi', example: 'Online learning is very convenient for busy people.' },
+      { id: 'w17', word: 'connect', ipa: '/kəˈnekt/', pos: 'v', meaning: 'kết nối', example: 'The internet helps us connect with friends worldwide.' },
+      { id: 'w18', word: 'skill', ipa: '/skɪl/', pos: 'n', meaning: 'kỹ năng', example: 'Communication is an essential skill at work.', collocation: 'soft skills' },
+    ],
+  },
+  {
+    id: 'v-int-health-edu',
+    level: 'intermediate',
+    title: 'Sức khỏe & Giáo dục',
+    description: 'Từ vựng Trung cấp • Bài 10 & 12: Lối sống lành mạnh, trường học và phương pháp học.',
+    words: [
+      { id: 'w19', word: 'balanced diet', ipa: '/ˈbæl.ənst ˈdaɪ.ət/', pos: 'np', meaning: 'chế độ ăn cân bằng', example: 'A balanced diet keeps your body strong and energetic.' },
+      { id: 'w20', word: 'mental health', ipa: '/ˈmen.təl helθ/', pos: 'np', meaning: 'sức khỏe tinh thần', example: 'Regular exercise benefits both physical and mental health.' },
+      { id: 'w21', word: 'symptom', ipa: '/ˈsɪmp.təm/', pos: 'n', meaning: 'triệu chứng', example: 'A sore throat is a common symptom of a cold.' },
+      { id: 'w22', word: 'curriculum', ipa: '/kəˈrɪk.jə.ləm/', pos: 'n', meaning: 'chương trình học', example: 'Schools should add practical skills to the curriculum.' },
+      { id: 'w23', word: 'concentrate', ipa: '/ˈkɒn.sən.treɪt/', pos: 'v', meaning: 'tập trung', example: 'Turn off notifications so you can concentrate on studying.', collocation: 'concentrate on' },
+      { id: 'w24', word: 'academic', ipa: '/ˌæk.əˈdem.ɪk/', pos: 'adj', meaning: 'thuộc học thuật', example: 'IELTS measures your academic English proficiency.' },
+    ],
+  },
+  {
+    id: 'v-int-env-transport',
+    level: 'intermediate',
+    title: 'Môi trường & Giao thông',
+    description: 'Từ vựng Trung cấp • Bài 14 & 17: Biến đổi khí hậu, bảo vệ thiên nhiên và phương tiện công cộng.',
+    words: [
+      { id: 'w25', word: 'pollution', ipa: '/pəˈluː.ʃən/', pos: 'n', meaning: 'sự ô nhiễm', example: 'Air pollution is a serious issue in big cities.', collocation: 'reduce pollution' },
+      { id: 'w26', word: 'renewable', ipa: '/rɪˈnjuː.ə.bəl/', pos: 'adj', meaning: 'có thể tái tạo', example: 'Solar power is a clean and renewable energy source.', collocation: 'renewable energy' },
+      { id: 'w27', word: 'traffic jam', ipa: '/ˈtræf.ɪk dʒæm/', pos: 'np', meaning: 'tắc đường', example: 'I got stuck in a traffic jam during rush hour.' },
+      { id: 'w28', word: 'public transport', ipa: '/ˌpʌb.lɪk ˈtræn.spɔːt/', pos: 'np', meaning: 'giao thông công cộng', example: 'Using public transport helps save fuel and reduce emissions.' },
+      { id: 'w29', word: 'recycle', ipa: '/ˌriːˈsaɪ.kəl/', pos: 'v', meaning: 'tái chế', example: 'We should recycle plastic bottles and paper.' },
+      { id: 'w30', word: 'climate change', ipa: '/ˈklaɪ.mət tʃeɪndʒ/', pos: 'np', meaning: 'biến đổi khí hậu', example: 'Climate change affects weather patterns around the globe.' },
+    ],
+  },
+  {
+    id: 'v-adv-society-econ',
+    level: 'advanced',
+    title: 'Xã hội, Kinh tế & Cơ sở hạ tầng',
+    description: 'Từ vựng Nâng cao • Bài 11, 17 & 18: Từ vựng ăn điểm Writing Task 2 & Reading.',
+    words: [
+      { id: 'w31', word: 'infrastructure', ipa: '/ˈɪn.frə.strʌk.tʃər/', pos: 'n', meaning: 'cơ sở hạ tầng', example: 'The government is investing heavily in urban infrastructure.' },
+      { id: 'w32', word: 'unemployment', ipa: '/ˌʌn.ɪmˈplɔɪ.mənt/', pos: 'n', meaning: 'tình trạng thất nghiệp', example: 'High unemployment rates can lead to social instability.', collocation: 'unemployment rate' },
+      { id: 'w33', word: 'sustainable', ipa: '/səˈsteɪ.nə.bəl/', pos: 'adj', meaning: 'bền vững', example: 'Sustainable development balances economic growth and nature.', collocation: 'sustainable growth' },
+      { id: 'w34', word: 'urbanization', ipa: '/ˌɜː.bə.naɪˈzeɪ.ʃən/', pos: 'n', meaning: 'đô thị hóa', example: 'Rapid urbanization puts pressure on housing and roads.' },
+      { id: 'w35', word: 'enforce', ipa: '/ɪnˈfɔːs/', pos: 'v', meaning: 'thi hành, thực thi (luật)', example: 'Authorities must strictly enforce traffic laws.', collocation: 'enforce the law' },
+      { id: 'w36', word: 'productivity', ipa: '/ˌprɒd.ʌkˈtɪv.ə.ti/', pos: 'n', meaning: 'năng suất', example: 'Flexible working hours can boost employee productivity.' },
+    ],
+  },
+];
