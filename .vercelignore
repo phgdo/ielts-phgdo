@@ -1,0 +1,7 @@
+*.zip
+*.rar
+*.7z
+node_modules/
+.git/
+scripts/
+__pycache__/
