@@ -1,0 +1,2346 @@
+[
+  {
+    "id": "vocabulary-basic-1-lesson-1-m-u",
+    "level": "basic",
+    "title": "1. Lesson 1- Mở đầu",
+    "description": "Từ vựng Cơ bản • 8 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-0-0",
+        "word": "nationality",
+        "ipa": "/ˌnæʃ.ənˈæl.ə.ti/",
+        "pos": "n",
+        "meaning": "quốc tịch",
+        "example": "What is your nationality?"
+      },
+      {
+        "id": "vg-0-1",
+        "word": "popular",
+        "ipa": "/ˈpɒp.jə.lər/",
+        "pos": "adj",
+        "meaning": "phổ biến, được ưa chuộng",
+        "example": "Football is very popular in Vietnam."
+      },
+      {
+        "id": "vg-0-2",
+        "word": "famous",
+        "ipa": "/ˈfeɪ.məs/",
+        "pos": "adj",
+        "meaning": "nổi tiếng",
+        "example": "Hanoi is famous for its street food."
+      },
+      {
+        "id": "vg-0-3",
+        "word": "terrible",
+        "ipa": "/ˈter.ə.bəl/",
+        "pos": "adj",
+        "meaning": "tồi tệ, kinh khủng",
+        "example": "The weather was terrible yesterday."
+      },
+      {
+        "id": "vg-0-4",
+        "word": "clever",
+        "ipa": "/ˈklev.ər/",
+        "pos": "adj",
+        "meaning": "thông minh",
+        "example": "That is a clever idea."
+      },
+      {
+        "id": "vg-0-5",
+        "word": "unlucky",
+        "ipa": "/ʌnˈlʌk.i/",
+        "pos": "adj",
+        "meaning": "không may mắn",
+        "example": "He was unlucky to lose the match."
+      },
+      {
+        "id": "vg-0-6",
+        "word": "lazy",
+        "ipa": "/ˈleɪ.zi/",
+        "pos": "adj",
+        "meaning": "lười biếng",
+        "example": "Don’t be lazy if you want to pass IELTS."
+      },
+      {
+        "id": "vg-0-7",
+        "word": "special",
+        "ipa": "/ˈspeʃ.əl/",
+        "pos": "adj",
+        "meaning": "đặc biệt",
+        "example": "Today is a special occasion."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-2-lesson-2-th-gi-i-t-nhi-n",
+    "level": "basic",
+    "title": "2. Lesson 2 - thế giới tự nhiên",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-1-0",
+        "word": "environment",
+        "ipa": "/ɪnˈvaɪ.rən.mənt/",
+        "pos": "n",
+        "meaning": "môi trường",
+        "example": "We must protect the natural environment."
+      },
+      {
+        "id": "vg-1-1",
+        "word": "weather",
+        "ipa": "/ˈweð.ər/",
+        "pos": "n",
+        "meaning": "thời tiết",
+        "example": "The weather is sunny and warm today."
+      },
+      {
+        "id": "vg-1-2",
+        "word": "mountain",
+        "ipa": "/ˈmaʊn.tɪn/",
+        "pos": "n",
+        "meaning": "núi",
+        "example": "We climbed a high mountain last summer."
+      },
+      {
+        "id": "vg-1-3",
+        "word": "ocean",
+        "ipa": "/ˈəʊ.ʃən/",
+        "pos": "n",
+        "meaning": "đại dương",
+        "example": "Plastic waste harms creatures in the ocean."
+      },
+      {
+        "id": "vg-1-4",
+        "word": "forest",
+        "ipa": "/ˈfɒr.ɪst/",
+        "pos": "n",
+        "meaning": "rừng",
+        "example": "Tropical forests are home to many animals."
+      },
+      {
+        "id": "vg-1-5",
+        "word": "wildlife",
+        "ipa": "/ˈwaɪld.laɪf/",
+        "pos": "n",
+        "meaning": "động vật hoang dã",
+        "example": "National parks help preserve wildlife."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-4-lesson-3-ho-t-ng-h-ng-ng-y",
+    "level": "basic",
+    "title": "4. Lesson 3 - Hoạt động hàng ngày",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-2-0",
+        "word": "routine",
+        "ipa": "/ruːˈtiːn/",
+        "pos": "n",
+        "meaning": "thói quen hàng ngày",
+        "example": "My morning routine starts at 6:30."
+      },
+      {
+        "id": "vg-2-1",
+        "word": "housework",
+        "ipa": "/ˈhaʊs.wɜːk/",
+        "pos": "n",
+        "meaning": "việc nhà",
+        "example": "Everyone should share the housework."
+      },
+      {
+        "id": "vg-2-2",
+        "word": "go on a trip",
+        "ipa": "/ɡəʊ ɒn ə trɪp/",
+        "pos": "vp",
+        "meaning": "đi du lịch / đi chơi xa",
+        "example": "We are going on a trip to Da Nang."
+      },
+      {
+        "id": "vg-2-3",
+        "word": "do the laundry",
+        "ipa": "/duː ðə ˈlɔːn.dri/",
+        "pos": "vp",
+        "meaning": "giặt quần áo",
+        "example": "I usually do the laundry on Sundays."
+      },
+      {
+        "id": "vg-2-4",
+        "word": "commute",
+        "ipa": "/kəˈmjuːt/",
+        "pos": "v",
+        "meaning": "đi lại (đi làm/đi học)",
+        "example": "He commutes to work by bus."
+      },
+      {
+        "id": "vg-2-5",
+        "word": "prepare",
+        "ipa": "/prɪˈpeər/",
+        "pos": "v",
+        "meaning": "chuẩn bị",
+        "example": "She prepares breakfast every morning."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-5-lesson-4-gia-nh",
+    "level": "basic",
+    "title": "5. Lesson 4 - Gia đình",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-3-0",
+        "word": "relative",
+        "ipa": "/ˈrel.ə.tɪv/",
+        "pos": "n",
+        "meaning": "họ hàng, người thân",
+        "example": "We visit our relatives at Tet."
+      },
+      {
+        "id": "vg-3-1",
+        "word": "generation",
+        "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+        "pos": "n",
+        "meaning": "thế hệ",
+        "example": "Three generations live in this house."
+      },
+      {
+        "id": "vg-3-2",
+        "word": "breakfast",
+        "ipa": "/ˈbrek.fəst/",
+        "pos": "n",
+        "meaning": "bữa sáng",
+        "example": "Having breakfast gives you energy."
+      },
+      {
+        "id": "vg-3-3",
+        "word": "dinner",
+        "ipa": "/ˈdɪn.ər/",
+        "pos": "n",
+        "meaning": "bữa tối",
+        "example": "Our family has dinner together at 7 p.m."
+      },
+      {
+        "id": "vg-3-4",
+        "word": "get on well with",
+        "ipa": "/ɡet ɒn wel wɪð/",
+        "pos": "vp",
+        "meaning": "hòa thuận với",
+        "example": "I get on well with my younger sister."
+      },
+      {
+        "id": "vg-3-5",
+        "word": "supportive",
+        "ipa": "/səˈpɔː.tɪv/",
+        "pos": "adj",
+        "meaning": "hay ủng hộ, giúp đỡ",
+        "example": "My parents are very supportive."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-7-lesson-5-ki-n-tr-c-v-n-i-th-t",
+    "level": "basic",
+    "title": "7. Lesson 5 - Kiến trúc và nội thất",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-4-0",
+        "word": "furniture",
+        "ipa": "/ˈfɜː.nɪ.tʃər/",
+        "pos": "n",
+        "meaning": "đồ nội thất (không đếm được)",
+        "example": "They bought new wooden furniture."
+      },
+      {
+        "id": "vg-4-1",
+        "word": "wardrobe",
+        "ipa": "/ˈwɔː.drəʊb/",
+        "pos": "n",
+        "meaning": "tủ quần áo",
+        "example": "Hang your coat in the wardrobe."
+      },
+      {
+        "id": "vg-4-2",
+        "word": "balcony",
+        "ipa": "/ˈbæl.kə.ni/",
+        "pos": "n",
+        "meaning": "ban công",
+        "example": "I grow flowers on the balcony."
+      },
+      {
+        "id": "vg-4-3",
+        "word": "spacious",
+        "ipa": "/ˈspeɪ.ʃəs/",
+        "pos": "adj",
+        "meaning": "rộng rãi",
+        "example": "The living room is bright and spacious."
+      },
+      {
+        "id": "vg-4-4",
+        "word": "comfortable",
+        "ipa": "/ˈkʌm.fə.tə.bəl/",
+        "pos": "adj",
+        "meaning": "thoải mái",
+        "example": "This sofa is very comfortable."
+      },
+      {
+        "id": "vg-4-5",
+        "word": "appliance",
+        "ipa": "/əˈplaɪ.əns/",
+        "pos": "n",
+        "meaning": "thiết bị gia dụng",
+        "example": "Modern kitchen appliances save time."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-8-lesson-6-s-c-kh-e",
+    "level": "basic",
+    "title": "8. Lesson 6 - sức khỏe",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-5-0",
+        "word": "headache",
+        "ipa": "/ˈhed.eɪk/",
+        "pos": "n",
+        "meaning": "đau đầu",
+        "example": "I have a terrible headache today."
+      },
+      {
+        "id": "vg-5-1",
+        "word": "symptom",
+        "ipa": "/ˈsɪmp.təm/",
+        "pos": "n",
+        "meaning": "triệu chứng",
+        "example": "Fever is a common symptom of the flu."
+      },
+      {
+        "id": "vg-5-2",
+        "word": "exercise",
+        "ipa": "/ˈek.sə.saɪz/",
+        "pos": "v/n",
+        "meaning": "tập thể dục",
+        "example": "Regular exercise keeps you fit."
+      },
+      {
+        "id": "vg-5-3",
+        "word": "healthy",
+        "ipa": "/ˈhel.θi/",
+        "pos": "adj",
+        "meaning": "khỏe mạnh, lành mạnh",
+        "example": "Eat plenty of healthy vegetables."
+      },
+      {
+        "id": "vg-5-4",
+        "word": "recover",
+        "ipa": "/rɪˈkʌv.ər/",
+        "pos": "v",
+        "meaning": "hồi phục",
+        "example": "She recovered quickly after resting."
+      },
+      {
+        "id": "vg-5-5",
+        "word": "appointment",
+        "ipa": "/əˈpɔɪnt.mənt/",
+        "pos": "n",
+        "meaning": "cuộc hẹn (bác sĩ)",
+        "example": "I have a dental appointment at 3 p.m."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-10-lesson-7-cu-c-s-ng-sinh-vi-n",
+    "level": "basic",
+    "title": "10. Lesson 7 - Cuộc sống sinh viên",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-6-0",
+        "word": "subject",
+        "ipa": "/ˈsʌb.dʒekt/",
+        "pos": "n",
+        "meaning": "môn học",
+        "example": "English is my favorite subject."
+      },
+      {
+        "id": "vg-6-1",
+        "word": "assignment",
+        "ipa": "/əˈsaɪn.mənt/",
+        "pos": "n",
+        "meaning": "bài tập lớn",
+        "example": "I need to submit my assignment tonight."
+      },
+      {
+        "id": "vg-6-2",
+        "word": "library",
+        "ipa": "/ˈlaɪ.brər.i/",
+        "pos": "n",
+        "meaning": "thư viện",
+        "example": "Students often study in the library."
+      },
+      {
+        "id": "vg-6-3",
+        "word": "scholarship",
+        "ipa": "/ˈskɒl.ə.ʃɪp/",
+        "pos": "n",
+        "meaning": "học bổng",
+        "example": "She won a scholarship to study abroad."
+      },
+      {
+        "id": "vg-6-4",
+        "word": "graduate",
+        "ipa": "/ˈɡrædʒ.u.eɪt/",
+        "pos": "v",
+        "meaning": "tốt nghiệp",
+        "example": "He will graduate from university next year."
+      },
+      {
+        "id": "vg-6-5",
+        "word": "dormitory",
+        "ipa": "/ˈdɔː.mɪ.tər.i/",
+        "pos": "n",
+        "meaning": "ký túc xá",
+        "example": "Living in a dormitory helps make friends."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-11-lesson-8-th-i-gian-r-nh-r-i",
+    "level": "basic",
+    "title": "11. Lesson 8 - Thời gian rảnh rỗi",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-7-0",
+        "word": "hobby",
+        "ipa": "/ˈhɒb.i/",
+        "pos": "n",
+        "meaning": "sở thích",
+        "example": "Reading books is a relaxing hobby."
+      },
+      {
+        "id": "vg-7-1",
+        "word": "hang out",
+        "ipa": "/hæŋ aʊt/",
+        "pos": "vp",
+        "meaning": "đi chơi cùng bạn bè",
+        "example": "We often hang out at a coffee shop."
+      },
+      {
+        "id": "vg-7-2",
+        "word": "comedy",
+        "ipa": "/ˈkɒm.ə.di/",
+        "pos": "n",
+        "meaning": "phim hài",
+        "example": "Watching a comedy helps me relax."
+      },
+      {
+        "id": "vg-7-3",
+        "word": "outdoor",
+        "ipa": "/ˈaʊt.dɔːr/",
+        "pos": "adj",
+        "meaning": "ngoài trời",
+        "example": "Cycling is a great outdoor activity."
+      },
+      {
+        "id": "vg-7-4",
+        "word": "musical instrument",
+        "ipa": "/ˈmjuː.zɪ.kəl ˈɪn.strə.mənt/",
+        "pos": "np",
+        "meaning": "nhạc cụ",
+        "example": "Can you play any musical instrument?"
+      },
+      {
+        "id": "vg-7-5",
+        "word": "relax",
+        "ipa": "/rɪˈlæks/",
+        "pos": "v",
+        "meaning": "thư giãn",
+        "example": "Listen to soft music to relax."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-13-lesson-9-c-ng-vi-c-v-ng-nghi-p",
+    "level": "basic",
+    "title": "13. Lesson 9- Công việc và đồng nghiệp",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-8-0",
+        "word": "colleague",
+        "ipa": "/ˈkɒl.iːɡ/",
+        "pos": "n",
+        "meaning": "đồng nghiệp",
+        "example": "My colleagues are very helpful."
+      },
+      {
+        "id": "vg-8-1",
+        "word": "salary",
+        "ipa": "/ˈsæl.ər.i/",
+        "pos": "n",
+        "meaning": "tiền lương",
+        "example": "He gets a good salary at his new job."
+      },
+      {
+        "id": "vg-8-2",
+        "word": "deadline",
+        "ipa": "/ˈded.laɪn/",
+        "pos": "n",
+        "meaning": "hạn chót",
+        "example": "We must meet the project deadline."
+      },
+      {
+        "id": "vg-8-3",
+        "word": "experience",
+        "ipa": "/ɪkˈspɪə.ri.əns/",
+        "pos": "n",
+        "meaning": "kinh nghiệm",
+        "example": "She has five years of teaching experience."
+      },
+      {
+        "id": "vg-8-4",
+        "word": "full-time",
+        "ipa": "/ˌfʊlˈtaɪm/",
+        "pos": "adj",
+        "meaning": "toàn thời gian",
+        "example": "He works full-time at a bank."
+      },
+      {
+        "id": "vg-8-5",
+        "word": "interview",
+        "ipa": "/ˈɪn.tə.vjuː/",
+        "pos": "n/v",
+        "meaning": "phỏng vấn",
+        "example": "I have a job interview tomorrow morning."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-basic-14-lesson-10-c-ng-ngh",
+    "level": "basic",
+    "title": "14. Lesson 10 - Công nghệ",
+    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-9-0",
+        "word": "device",
+        "ipa": "/dɪˈvaɪs/",
+        "pos": "n",
+        "meaning": "thiết bị",
+        "example": "Smartphones are essential devices today."
+      },
+      {
+        "id": "vg-9-1",
+        "word": "convenient",
+        "ipa": "/kənˈviː.ni.ənt/",
+        "pos": "adj",
+        "meaning": "tiện lợi",
+        "example": "Online shopping is fast and convenient."
+      },
+      {
+        "id": "vg-9-2",
+        "word": "connect",
+        "ipa": "/kəˈnekt/",
+        "pos": "v",
+        "meaning": "kết nối",
+        "example": "Social media connects people worldwide."
+      },
+      {
+        "id": "vg-9-3",
+        "word": "software",
+        "ipa": "/ˈsɒft.weər/",
+        "pos": "n",
+        "meaning": "phần mềm",
+        "example": "Update your software regularly."
+      },
+      {
+        "id": "vg-9-4",
+        "word": "password",
+        "ipa": "/ˈpɑːs.wɜːd/",
+        "pos": "n",
+        "meaning": "mật khẩu",
+        "example": "Use a strong password for your account."
+      },
+      {
+        "id": "vg-9-5",
+        "word": "download",
+        "ipa": "/ˌdaʊnˈləʊd/",
+        "pos": "v",
+        "meaning": "tải xuống",
+        "example": "You can download the study materials here."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-1-lesson-1-ngo-i-h-nh",
+    "level": "intermediate",
+    "title": "1. Lesson 1_ Ngoại hình",
+    "description": "Từ vựng Trung cấp • 3 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-10-0",
+        "word": "S",
+        "ipa": "/.../",
+        "pos": "size",
+        "meaning": "long",
+        "example": "Practice using 'S' in an IELTS sentence."
+      },
+      {
+        "id": "vg-10-1",
+        "word": "C",
+        "ipa": "/.../",
+        "pos": "color",
+        "meaning": "blonde",
+        "example": "Practice using 'C' in an IELTS sentence."
+      },
+      {
+        "id": "vg-10-2",
+        "word": "O",
+        "ipa": "/.../",
+        "pos": "opinion",
+        "meaning": "smart",
+        "example": "Practice using 'O' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-2-lesson-2-t-nh-c-ch-v-m-i-quan-h-x-h-i",
+    "level": "intermediate",
+    "title": "2. Lesson 2_ Tính cách và mối quan hệ xã hội",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-11-0",
+        "word": "generous",
+        "ipa": "/ˈdʒen.ər.əs/",
+        "pos": "adj",
+        "meaning": "hào phóng",
+        "example": "She is generous with her time."
+      },
+      {
+        "id": "vg-11-1",
+        "word": "reliable",
+        "ipa": "/rɪˈlaɪ.ə.bəl/",
+        "pos": "adj",
+        "meaning": "đáng tin cậy",
+        "example": "A reliable friend always keeps promises."
+      },
+      {
+        "id": "vg-11-2",
+        "word": "ambitious",
+        "ipa": "/æmˈbɪʃ.əs/",
+        "pos": "adj",
+        "meaning": "có tham vọng",
+        "example": "He is ambitious and works very hard."
+      },
+      {
+        "id": "vg-11-3",
+        "word": "keep in touch",
+        "ipa": "/kiːp ɪn tʌtʃ/",
+        "pos": "vp",
+        "meaning": "giữ liên lạc",
+        "example": "We still keep in touch after graduation."
+      },
+      {
+        "id": "vg-11-4",
+        "word": "sociable",
+        "ipa": "/ˈsəʊ.ʃə.bəl/",
+        "pos": "adj",
+        "meaning": "hòa đồng",
+        "example": "She is sociable and makes friends easily."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-3-lesson-3-s-ki-n-l-k-ni-m",
+    "level": "intermediate",
+    "title": "3. Lesson 3_  Sự kiện, lễ kỉ niệm",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-12-0",
+        "word": "celebrate",
+        "ipa": "/ˈsel.ə.breɪt/",
+        "pos": "v",
+        "meaning": "tổ chức ăn mừng",
+        "example": "We celebrate Lunar New Year with family."
+      },
+      {
+        "id": "vg-12-1",
+        "word": "tradition",
+        "ipa": "/trəˈdɪʃ.ən/",
+        "pos": "n",
+        "meaning": "truyền thống",
+        "example": "Giving lucky money is a Tet tradition."
+      },
+      {
+        "id": "vg-12-2",
+        "word": "festival",
+        "ipa": "/ˈfes.tɪ.vəl/",
+        "pos": "n",
+        "meaning": "lễ hội",
+        "example": "The Mid-Autumn Festival is joyful."
+      },
+      {
+        "id": "vg-12-3",
+        "word": "anniversary",
+        "ipa": "/ˌæn.ɪˈvɜː.sər.i/",
+        "pos": "n",
+        "meaning": "ngày kỷ niệm",
+        "example": "Today is their 10th wedding anniversary."
+      },
+      {
+        "id": "vg-12-4",
+        "word": "atmosphere",
+        "ipa": "/ˈæt.mə.sfɪər/",
+        "pos": "n",
+        "meaning": "bầu không khí",
+        "example": "The party had a warm atmosphere."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-4-lesson-4-nh-c-a",
+    "level": "intermediate",
+    "title": "4. Lesson 4_  Nhà cửa",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-13-0",
+        "word": "accommodation",
+        "ipa": "/əˌkɒm.əˈdeɪ.ʃən/",
+        "pos": "n",
+        "meaning": "chỗ ở",
+        "example": "Student accommodation near campus is costly."
+      },
+      {
+        "id": "vg-13-1",
+        "word": "neighborhood",
+        "ipa": "/ˈneɪ.bə.hʊd/",
+        "pos": "n",
+        "meaning": "khu dân cư, hàng xóm",
+        "example": "I live in a quiet neighborhood."
+      },
+      {
+        "id": "vg-13-2",
+        "word": "renovate",
+        "ipa": "/ˈren.ə.veɪt/",
+        "pos": "v",
+        "meaning": "cải tạo, sửa sang",
+        "example": "They plan to renovate their old house."
+      },
+      {
+        "id": "vg-13-3",
+        "word": "suburb",
+        "ipa": "/ˈsʌb.ɜːb/",
+        "pos": "n",
+        "meaning": "vùng ngoại ô",
+        "example": "Many families prefer living in the suburbs."
+      },
+      {
+        "id": "vg-13-4",
+        "word": "convenience",
+        "ipa": "/kənˈviː.ni.əns/",
+        "pos": "n",
+        "meaning": "sự tiện nghi",
+        "example": "City apartments offer great convenience."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-6-lesson-5-th-i-ti-t-v-kh-h-u",
+    "level": "intermediate",
+    "title": "6. Lesson 5_ Thời tiết và khí hậu",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-14-0",
+        "word": "climate",
+        "ipa": "/ˈklaɪ.mət/",
+        "pos": "n",
+        "meaning": "khí hậu",
+        "example": "Vietnam has a tropical monsoon climate."
+      },
+      {
+        "id": "vg-14-1",
+        "word": "humid",
+        "ipa": "/ˈhjuː.mɪd/",
+        "pos": "adj",
+        "meaning": "ẩm ướt",
+        "example": "Summer days are often hot and humid."
+      },
+      {
+        "id": "vg-14-2",
+        "word": "forecast",
+        "ipa": "/ˈfɔː.kɑːst/",
+        "pos": "n",
+        "meaning": "dự báo thời tiết",
+        "example": "Check the weather forecast before leaving."
+      },
+      {
+        "id": "vg-14-3",
+        "word": "drought",
+        "ipa": "/draʊt/",
+        "pos": "n",
+        "meaning": "hạn hán",
+        "example": "Long droughts damage crops severely."
+      },
+      {
+        "id": "vg-14-4",
+        "word": "temperature",
+        "ipa": "/ˈtem.prə.tʃər/",
+        "pos": "n",
+        "meaning": "nhiệt độ",
+        "example": "The temperature dropped below 15 degrees."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-7-lesson-6-c-m-x-c-v-quan-i-m",
+    "level": "intermediate",
+    "title": "7. Lesson 6_ Cảm xúc và quan điểm",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-15-0",
+        "word": "disappointed",
+        "ipa": "/ˌdɪs.əˈpɔɪn.tɪd/",
+        "pos": "adj",
+        "meaning": "thất vọng",
+        "example": "He felt disappointed with the result."
+      },
+      {
+        "id": "vg-15-1",
+        "word": "confident",
+        "ipa": "/ˈkɒn.fɪ.dənt/",
+        "pos": "adj",
+        "meaning": "tự tin",
+        "example": "Practice helps you feel more confident."
+      },
+      {
+        "id": "vg-15-2",
+        "word": "anxious",
+        "ipa": "/ˈæŋk.ʃəs/",
+        "pos": "adj",
+        "meaning": "lo âu",
+        "example": "Many students feel anxious before exams."
+      },
+      {
+        "id": "vg-15-3",
+        "word": "perspective",
+        "ipa": "/pəˈspek.tɪv/",
+        "pos": "n",
+        "meaning": "góc nhìn, quan điểm",
+        "example": "Reading widens your perspective on life."
+      },
+      {
+        "id": "vg-15-4",
+        "word": "agree",
+        "ipa": "/əˈɡriː/",
+        "pos": "v",
+        "meaning": "đồng ý",
+        "example": "I completely agree with your opinion."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-8-lesson-7-vui-ch-i-gi-i-tr",
+    "level": "intermediate",
+    "title": "8. Lesson 7_ Vui chơi giải trí",
+    "description": "Từ vựng Trung cấp • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-16-0",
+        "word": "Craftsmanship",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự",
+        "example": "Practice using 'Craftsmanship' in an IELTS sentence."
+      },
+      {
+        "id": "vg-16-1",
+        "word": "Preferable",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "được",
+        "example": "Practice using 'Preferable' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-9-lesson-8-mua-s-m",
+    "level": "intermediate",
+    "title": "9. Lesson 8_ Mua sắm",
+    "description": "Từ vựng Trung cấp • 4 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-17-0",
+        "word": "Branding",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "Việc xây",
+        "example": "Practice using 'Branding' in an IELTS sentence."
+      },
+      {
+        "id": "vg-17-1",
+        "word": "Luxurious",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "sang",
+        "example": "Practice using 'Luxurious' in an IELTS sentence."
+      },
+      {
+        "id": "vg-17-2",
+        "word": "Consumption",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự",
+        "example": "Practice using 'Consumption' in an IELTS sentence."
+      },
+      {
+        "id": "vg-17-3",
+        "word": "To give somebody a discount",
+        "ipa": "/.../",
+        "pos": "of",
+        "meaning": "Giảm giá cho ai",
+        "example": "Practice using 'To give somebody a discount' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-11-lesson-9-n-u-ng",
+    "level": "intermediate",
+    "title": "11. Lesson 9_ Ăn uống",
+    "description": "Từ vựng Trung cấp • 1 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-18-0",
+        "word": "Consumption",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "Sự",
+        "example": "Practice using 'Consumption' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-12-lesson-10-s-c-kho",
+    "level": "intermediate",
+    "title": "12. Lesson 10_ Sức khoẻ",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-19-0",
+        "word": "balanced diet",
+        "ipa": "/ˈbæl.ənst ˈdaɪ.ət/",
+        "pos": "np",
+        "meaning": "chế độ ăn cân bằng",
+        "example": "A balanced diet prevents many diseases."
+      },
+      {
+        "id": "vg-19-1",
+        "word": "mental health",
+        "ipa": "/ˈmen.təl helθ/",
+        "pos": "np",
+        "meaning": "sức khỏe tinh thần",
+        "example": "Sleep is vital for mental health."
+      },
+      {
+        "id": "vg-19-2",
+        "word": "obesity",
+        "ipa": "/əʊˈbiː.sə.ti/",
+        "pos": "n",
+        "meaning": "bệnh béo phì",
+        "example": "Fast food contributes to obesity."
+      },
+      {
+        "id": "vg-19-3",
+        "word": "nutrition",
+        "ipa": "/njuːˈtrɪʃ.ən/",
+        "pos": "n",
+        "meaning": "dinh dưỡng",
+        "example": "Good nutrition supports child growth."
+      },
+      {
+        "id": "vg-19-4",
+        "word": "treatment",
+        "ipa": "/ˈtriːt.mənt/",
+        "pos": "n",
+        "meaning": "sự điều trị",
+        "example": "Early treatment leads to faster recovery."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-13-lesson-11-ngh-thu-t-v-th-thao",
+    "level": "intermediate",
+    "title": "13. Lesson 11_ Nghệ thuật và thể thao",
+    "description": "Từ vựng Trung cấp • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-20-0",
+        "word": "Symphonic",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "Giao",
+        "example": "Practice using 'Symphonic' in an IELTS sentence."
+      },
+      {
+        "id": "vg-20-1",
+        "word": "Production",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "Hoạt",
+        "example": "Practice using 'Production' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-14-lesson-12-gi-o-d-c",
+    "level": "intermediate",
+    "title": "14. Lesson 12_ Giáo dục",
+    "description": "Từ vựng Trung cấp • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-21-0",
+        "word": "Graduation",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự tốt",
+        "example": "Practice using 'Graduation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-21-1",
+        "word": "Lecturer",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "giảng",
+        "example": "Practice using 'Lecturer' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-16-lesson-13-c-ng-vi-c",
+    "level": "intermediate",
+    "title": "16. Lesson 13_ Công việc",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-22-0",
+        "word": "promotion",
+        "ipa": "/prəˈməʊ.ʃən/",
+        "pos": "n",
+        "meaning": "sự thăng chức",
+        "example": "She got a promotion after two years."
+      },
+      {
+        "id": "vg-22-1",
+        "word": "candidate",
+        "ipa": "/ˈkæn.dɪ.dət/",
+        "pos": "n",
+        "meaning": "ứng viên",
+        "example": "Over 50 candidates applied for the role."
+      },
+      {
+        "id": "vg-22-2",
+        "word": "workload",
+        "ipa": "/ˈwɜːk.ləʊd/",
+        "pos": "n",
+        "meaning": "khối lượng công việc",
+        "example": "Managers should balance staff workload."
+      },
+      {
+        "id": "vg-22-3",
+        "word": "resign",
+        "ipa": "/rɪˈzaɪn/",
+        "pos": "v",
+        "meaning": "từ chức, nghỉ việc",
+        "example": "He decided to resign to start a business."
+      },
+      {
+        "id": "vg-22-4",
+        "word": "efficient",
+        "ipa": "/ɪˈfɪʃ.ənt/",
+        "pos": "adj",
+        "meaning": "hiệu quả, năng suất",
+        "example": "Automation makes work more efficient."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-17-lesson-14-m-i-tr-ng-v-th-gi-i-t-nhi-n",
+    "level": "intermediate",
+    "title": "17. Lesson 14_ Môi trường và thế giới tự nhiên",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-23-0",
+        "word": "pollution",
+        "ipa": "/pəˈluː.ʃən/",
+        "pos": "n",
+        "meaning": "sự ô nhiễm",
+        "example": "Air pollution threatens public health."
+      },
+      {
+        "id": "vg-23-1",
+        "word": "renewable",
+        "ipa": "/rɪˈnjuː.ə.bəl/",
+        "pos": "adj",
+        "meaning": "có thể tái tạo",
+        "example": "Solar energy is a renewable resource."
+      },
+      {
+        "id": "vg-23-2",
+        "word": "deforestation",
+        "ipa": "/diːˌfɒr.ɪˈsteɪ.ʃən/",
+        "pos": "n",
+        "meaning": "nạn phá rừng",
+        "example": "Deforestation destroys animal habitats."
+      },
+      {
+        "id": "vg-23-3",
+        "word": "recycle",
+        "ipa": "/ˌriːˈsaɪ.kəl/",
+        "pos": "v",
+        "meaning": "tái chế",
+        "example": "Recycle paper and glass whenever possible."
+      },
+      {
+        "id": "vg-23-4",
+        "word": "ecosystem",
+        "ipa": "/ˈiː.kəʊˌsɪs.təm/",
+        "pos": "n",
+        "meaning": "hệ sinh thái",
+        "example": "Oceans are fragile ecosystems."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-18-lesson-15-phim-v-truy-n-th-ng",
+    "level": "intermediate",
+    "title": "18. Lesson 15_ Phim và truyền thông",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-24-0",
+        "word": "documentary",
+        "ipa": "/ˌdɒk.jəˈmen.tər.i/",
+        "pos": "n",
+        "meaning": "phim tài liệu",
+        "example": "I watched a documentary about wildlife."
+      },
+      {
+        "id": "vg-24-1",
+        "word": "broadcast",
+        "ipa": "/ˈbrɔːd.kɑːst/",
+        "pos": "v",
+        "meaning": "phát sóng",
+        "example": "The final match was broadcast live."
+      },
+      {
+        "id": "vg-24-2",
+        "word": "audience",
+        "ipa": "/ˈɔː.di.əns/",
+        "pos": "n",
+        "meaning": "khán giả",
+        "example": "The film attracted a huge audience."
+      },
+      {
+        "id": "vg-24-3",
+        "word": "journalist",
+        "ipa": "/ˈdʒɜː.nə.lɪst/",
+        "pos": "n",
+        "meaning": "nhà báo",
+        "example": "Journalists must verify facts carefully."
+      },
+      {
+        "id": "vg-24-4",
+        "word": "entertaining",
+        "ipa": "/ˌen.təˈteɪ.nɪŋ/",
+        "pos": "adj",
+        "meaning": "mang tính giải trí",
+        "example": "The show was both educational and entertaining."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-20-lesson-16-a-i-m-n-i-ch-n",
+    "level": "intermediate",
+    "title": "20. Lesson 16_ Địa điểm, nơi chốn",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-25-0",
+        "word": "destination",
+        "ipa": "/ˌdes.tɪˈneɪ.ʃən/",
+        "pos": "n",
+        "meaning": "điểm đến",
+        "example": "Da Lat is a popular tourist destination."
+      },
+      {
+        "id": "vg-25-1",
+        "word": "landmark",
+        "ipa": "/ˈlænd.mɑːk/",
+        "pos": "n",
+        "meaning": "địa danh nổi tiếng",
+        "example": "Hoan Kiem Lake is an iconic landmark."
+      },
+      {
+        "id": "vg-25-2",
+        "word": "rural",
+        "ipa": "/ˈrʊə.rəl/",
+        "pos": "adj",
+        "meaning": "thuộc nông thôn",
+        "example": "Life in rural areas is peaceful."
+      },
+      {
+        "id": "vg-25-3",
+        "word": "urban",
+        "ipa": "/ˈɜː.bən/",
+        "pos": "adj",
+        "meaning": "thuộc đô thị",
+        "example": "Urban areas often have better schools."
+      },
+      {
+        "id": "vg-25-4",
+        "word": "scenery",
+        "ipa": "/ˈsiː.nər.i/",
+        "pos": "n",
+        "meaning": "phong cảnh",
+        "example": "The mountain scenery was breathtaking."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-intermediate-21-lesson-17-ph-ng-ti-n-giao-th-ng",
+    "level": "intermediate",
+    "title": "21. Lesson 17_ Phương tiện giao thông",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-26-0",
+        "word": "public transport",
+        "ipa": "/ˌpʌb.lɪk ˈtræn.spɔːt/",
+        "pos": "np",
+        "meaning": "giao thông công cộng",
+        "example": "Using public transport reduces emissions."
+      },
+      {
+        "id": "vg-26-1",
+        "word": "traffic congestion",
+        "ipa": "/ˈtræf.ɪk kənˈdʒes.tʃən/",
+        "pos": "np",
+        "meaning": "tắc nghẽn giao thông",
+        "example": "Traffic congestion is worse at rush hour."
+      },
+      {
+        "id": "vg-26-2",
+        "word": "pedestrian",
+        "ipa": "/pəˈdes.tri.ən/",
+        "pos": "n",
+        "meaning": "người đi bộ",
+        "example": "Cities need safer lanes for pedestrians."
+      },
+      {
+        "id": "vg-26-3",
+        "word": "punctual",
+        "ipa": "/ˈpʌŋk.tʃu.əl/",
+        "pos": "adj",
+        "meaning": "đúng giờ",
+        "example": "Japanese trains are famously punctual."
+      },
+      {
+        "id": "vg-26-4",
+        "word": "fare",
+        "ipa": "/feər/",
+        "pos": "n",
+        "meaning": "tiền vé",
+        "example": "Bus fares are affordable for students."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-2-lesson-2-t-n-i",
+    "level": "advanced",
+    "title": "2. Lesson 2_ Từ nối",
+    "description": "Từ vựng Nâng cao • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-27-0",
+        "word": "Supposedly",
+        "ipa": "/səˈpəʊ.zɪd.li/",
+        "pos": "adv",
+        "meaning": "có khả năng là",
+        "example": "Practice using 'Supposedly' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-1",
+        "word": "Thereafter",
+        "ipa": "/ˌðeəˈrɑːf.tər/",
+        "pos": "adv",
+        "meaning": "sau đó",
+        "example": "Practice using 'Thereafter' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-2",
+        "word": "Amid",
+        "ipa": "/əˈmɪd/",
+        "pos": "prep",
+        "meaning": "ở giữa",
+        "example": "Practice using 'Amid' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-3",
+        "word": "Albeit",
+        "ipa": "/ɔːlˈbiː.ɪt/",
+        "pos": "conj",
+        "meaning": "mặc dù",
+        "example": "Practice using 'Albeit' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-4",
+        "word": "Altogether",
+        "ipa": "/ˌɔːl.təˈɡeð.ər/",
+        "pos": "adv",
+        "meaning": "hoàn toàn",
+        "example": "Practice using 'Altogether' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-5",
+        "word": "Thereby",
+        "ipa": "/ˌðeəˈbaɪ/",
+        "pos": "adv",
+        "meaning": "bằng cách ấy",
+        "example": "Practice using 'Thereby' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-3-lesson-3-th-i-gian",
+    "level": "advanced",
+    "title": "3. Lesson 3_ Thời gian",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-28-0",
+        "word": "punctuality",
+        "ipa": "/ˌpʌŋk.tʃuˈæl.ə.ti/",
+        "pos": "n",
+        "meaning": "sự đúng giờ",
+        "example": "Punctuality shows respect for others."
+      },
+      {
+        "id": "vg-28-1",
+        "word": "temporary",
+        "ipa": "/ˈtem.pər.ər.i/",
+        "pos": "adj",
+        "meaning": "tạm thời",
+        "example": "This is only a temporary solution."
+      },
+      {
+        "id": "vg-28-2",
+        "word": "permanent",
+        "ipa": "/ˈpɜː.mə.nənt/",
+        "pos": "adj",
+        "meaning": "lâu dài, vĩnh viễn",
+        "example": "She is looking for a permanent job."
+      },
+      {
+        "id": "vg-28-3",
+        "word": "simultaneously",
+        "ipa": "/ˌsɪm.əlˈteɪ.ni.əs.li/",
+        "pos": "adv",
+        "meaning": "đồng thời, cùng lúc",
+        "example": "Two events happened simultaneously."
+      },
+      {
+        "id": "vg-28-4",
+        "word": "deadline",
+        "ipa": "/ˈded.laɪn/",
+        "pos": "n",
+        "meaning": "hạn chót",
+        "example": "Always plan ahead to meet deadlines."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-4-lesson-4-c-th-con-ng-i",
+    "level": "advanced",
+    "title": "4. Lesson 4_ Cơ thể con người",
+    "description": "Từ vựng Nâng cao • 14 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-29-0",
+        "word": "inflammation",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự sưng",
+        "example": "Practice using 'inflammation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-1",
+        "word": "intersection",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "a place where two or more roads, lines, etc. meet or cross each other",
+        "example": "Practice using 'intersection' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-2",
+        "word": "derail",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "the train leaving the track",
+        "example": "Practice using 'derail' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-3",
+        "word": "fallacy",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "an idea that a lot of people think is true but is in fact false",
+        "example": "Practice using 'fallacy' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-4",
+        "word": "Pear-shaped",
+        "ipa": "/peər.ʃeɪpt/",
+        "pos": "adj",
+        "meaning": "Hình quả lê",
+        "example": "Practice using 'Pear-shaped' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-5",
+        "word": "Faded",
+        "ipa": "/ˈfeɪ.dɪd/",
+        "pos": "adj",
+        "meaning": "Mờ, nhạt",
+        "example": "Practice using 'Faded' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-6",
+        "word": "Ridiculous",
+        "ipa": "/rɪˈdɪk.jə.ləs/",
+        "pos": "adj",
+        "meaning": "Ngớ ngẩn, nực cười",
+        "example": "Practice using 'Ridiculous' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-7",
+        "word": "Crystal",
+        "ipa": "/ˈkrɪs.təl/",
+        "pos": "n",
+        "meaning": "Pha lê",
+        "example": "Practice using 'Crystal' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-8",
+        "word": "Elaborate",
+        "ipa": "/iˈlæb.ər.ət/",
+        "pos": "adj",
+        "meaning": "Cầu kỳ",
+        "example": "Practice using 'Elaborate' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-9",
+        "word": "Striking",
+        "ipa": "/ˈstraɪkɪŋ/",
+        "pos": "adj",
+        "meaning": "Nổi bật",
+        "example": "Practice using 'Striking' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-10",
+        "word": "Complication",
+        "ipa": "/ˌkɒm.plɪˈkeɪ.ʃən/",
+        "pos": "n",
+        "meaning": "Biến chứng",
+        "example": "Practice using 'Complication' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-11",
+        "word": "Donation",
+        "ipa": "/dəʊˈneɪ.ʃən/",
+        "pos": "n",
+        "meaning": "Sự biếu tặng; hiến tạng",
+        "example": "Practice using 'Donation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-12",
+        "word": "High-fibre",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "nhiều chất xơ",
+        "example": "Practice using 'High-fibre' in an IELTS sentence."
+      },
+      {
+        "id": "vg-29-13",
+        "word": "Moderation in",
+        "ipa": "/.../",
+        "pos": "doing",
+        "meaning": "điều độ/tiết chế khi làm gì đó",
+        "example": "Practice using 'Moderation in' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-6-lesson-5-c-m-x-c-v-quan-i-m",
+    "level": "advanced",
+    "title": "6.Lesson 5_ Cảm xúc và quan điểm",
+    "description": "Từ vựng Nâng cao • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-30-0",
+        "word": "Detriment",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "tác nhân gây hại",
+        "example": "Practice using 'Detriment' in an IELTS sentence."
+      },
+      {
+        "id": "vg-30-1",
+        "word": "All-rounded progress",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự tiến bộ toàn diện",
+        "example": "Practice using 'All-rounded progress' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-7-lesson-6-m-i-quan-h-trong-cu-c-s-ng",
+    "level": "advanced",
+    "title": "7.Lesson 6_ Mối quan hệ trong cuộc sống",
+    "description": "Từ vựng Nâng cao • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-31-0",
+        "word": "deceased",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "quá cố",
+        "example": "Practice using 'deceased' in an IELTS sentence."
+      },
+      {
+        "id": "vg-31-1",
+        "word": "compatible",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "tương thích, hòa hợp",
+        "example": "Practice using 'compatible' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-9-lesson-7-n-u-ng",
+    "level": "advanced",
+    "title": "9.Lesson 7_ Ăn uống",
+    "description": "Từ vựng Nâng cao • 3 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-32-0",
+        "word": "deceased",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "quá cố",
+        "example": "Practice using 'deceased' in an IELTS sentence."
+      },
+      {
+        "id": "vg-32-1",
+        "word": "compatible",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "tương thích, hòa hợp",
+        "example": "Practice using 'compatible' in an IELTS sentence."
+      },
+      {
+        "id": "vg-32-2",
+        "word": "Listeria",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "​a type of bacteria that makes people ill if they eat food that contains it",
+        "example": "Practice using 'Listeria' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-10-lesson-8-gi-i-tr",
+    "level": "advanced",
+    "title": "10.Lesson 8_ Giải trí",
+    "description": "Từ vựng Nâng cao • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-33-0",
+        "word": "Listeria",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "a type of bacteria that makes people ill if they eat food that contains it",
+        "example": "Practice using 'Listeria' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-1",
+        "word": "aficionados",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "a person who likes a particular activity",
+        "example": "Practice using 'aficionados' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-2",
+        "word": "climax",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "cao trào (của một sự kiện, câu chuyện)",
+        "example": "Practice using 'climax' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-3",
+        "word": "mischievous",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "tinh nghịch = naughty",
+        "example": "Practice using 'mischievous' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-4",
+        "word": "sprite",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "một sinh vật nhỏ, có phép thuật (thường xuất hiện trong các câu chuyện)",
+        "example": "Practice using 'sprite' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-5",
+        "word": "deep fissures",
+        "ipa": "/.../",
+        "pos": "nghĩa bóng",
+        "meaning": "rạn nứt sâu sắc",
+        "example": "Practice using 'deep fissures' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-11-lesson-9-v-n-ho-v-du-l-ch",
+    "level": "advanced",
+    "title": "11.Lesson 9_ Văn hoá và du lịch",
+    "description": "Từ vựng Nâng cao • 2 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-34-0",
+        "word": "Nomadic life",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "a life which includes traveling a lot.",
+        "example": "Practice using 'Nomadic life' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-1",
+        "word": "nausea",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "the feeling you have when you want to vomit",
+        "example": "Practice using 'nausea' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-13-lesson-10-nh-c-a-v-x-y-d-ng",
+    "level": "advanced",
+    "title": "13.Lesson 10_ Nhà cửa và xây dựng",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-35-0",
+        "word": "architecture",
+        "ipa": "/ˈɑː.kɪ.tek.tʃər/",
+        "pos": "n",
+        "meaning": "kiến trúc",
+        "example": "Hoi An is known for its ancient architecture."
+      },
+      {
+        "id": "vg-35-1",
+        "word": "skyscraper",
+        "ipa": "/ˈskaɪˌskreɪ.pər/",
+        "pos": "n",
+        "meaning": "tòa nhà chọc trời",
+        "example": "Glass skyscrapers dominate the city skyline."
+      },
+      {
+        "id": "vg-35-2",
+        "word": "residential",
+        "ipa": "/ˌrez.ɪˈden.ʃəl/",
+        "pos": "adj",
+        "meaning": "thuộc khu dân cư",
+        "example": "Noise is restricted in residential areas."
+      },
+      {
+        "id": "vg-35-3",
+        "word": "construct",
+        "ipa": "/kənˈstrʌkt/",
+        "pos": "v",
+        "meaning": "xây dựng",
+        "example": "They will construct a new bridge here."
+      },
+      {
+        "id": "vg-35-4",
+        "word": "maintenance",
+        "ipa": "/ˈmeɪn.tən.əns/",
+        "pos": "n",
+        "meaning": "sự bảo trì",
+        "example": "Old buildings require regular maintenance."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-14-lesson-11-truy-n-th-ng-v-x-h-i",
+    "level": "advanced",
+    "title": "14.Lesson 11_ Truyền thông và xã hội",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-36-0",
+        "word": "influence",
+        "ipa": "/ˈɪn.flu.əns/",
+        "pos": "n/v",
+        "meaning": "ảnh hưởng",
+        "example": "Social media has a huge influence on youth."
+      },
+      {
+        "id": "vg-36-1",
+        "word": "misinformation",
+        "ipa": "/ˌmɪs.ɪn.fəˈmeɪ.ʃən/",
+        "pos": "n",
+        "meaning": "thông tin sai lệch",
+        "example": "Verify news sources to avoid misinformation."
+      },
+      {
+        "id": "vg-36-2",
+        "word": "privacy",
+        "ipa": "/ˈprɪv.ə.si/",
+        "pos": "n",
+        "meaning": "quyền riêng tư",
+        "example": "Protect your online privacy carefully."
+      },
+      {
+        "id": "vg-36-3",
+        "word": "community",
+        "ipa": "/kəˈmjuː.nə.ti/",
+        "pos": "n",
+        "meaning": "cộng đồng",
+        "example": "Volunteers help strengthen the local community."
+      },
+      {
+        "id": "vg-36-4",
+        "word": "inequality",
+        "ipa": "/ˌɪn.ɪˈkwɒl.ə.ti/",
+        "pos": "n",
+        "meaning": "sự bất bình đẳng",
+        "example": "Education helps reduce social inequality."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-15-lesson-12-ch-nh-tr-v-chi-n-tranh",
+    "level": "advanced",
+    "title": "15.Lesson 12_ Chính trị và chiến tranh",
+    "description": "Từ vựng Nâng cao • 1 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-37-0",
+        "word": "condemn",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "object, strongly disagree",
+        "example": "Practice using 'condemn' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-17-lesson-13-t-i-c-v-h-nh-ph-t",
+    "level": "advanced",
+    "title": "17.Lesson 13_ Tội ác và hình phạt",
+    "description": "Từ vựng Nâng cao • 6 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-38-0",
+        "word": "Presume",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "cho rằng",
+        "example": "Practice using 'Presume' in an IELTS sentence."
+      },
+      {
+        "id": "vg-38-1",
+        "word": "Harsh",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "hà khắc",
+        "example": "Practice using 'Harsh' in an IELTS sentence."
+      },
+      {
+        "id": "vg-38-2",
+        "word": "Robbery",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "tội trộm cắp",
+        "example": "Practice using 'Robbery' in an IELTS sentence."
+      },
+      {
+        "id": "vg-38-3",
+        "word": "Detain",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "giam giữ",
+        "example": "Practice using 'Detain' in an IELTS sentence."
+      },
+      {
+        "id": "vg-38-4",
+        "word": "Raping",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "tội hiếp dâm",
+        "example": "Practice using 'Raping' in an IELTS sentence."
+      },
+      {
+        "id": "vg-38-5",
+        "word": "Murder",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "tội giết người",
+        "example": "Practice using 'Murder' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-18-lesson-14-gi-o-d-c",
+    "level": "advanced",
+    "title": "18.Lesson 14_ Giáo dục",
+    "description": "Từ vựng Nâng cao • 25 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-39-0",
+        "word": "opt for",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "lựa chọn cái gì đó",
+        "example": "Practice using 'opt for' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-1",
+        "word": "enrol",
+        "ipa": "/ɪnˈrəʊl/",
+        "pos": "v",
+        "meaning": "tham gia vào việc gì",
+        "example": "Practice using 'enrol' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-2",
+        "word": "potentially",
+        "ipa": "/pəˈten.ʃəl.i/",
+        "pos": "adv",
+        "meaning": "tiềm năng",
+        "example": "Practice using 'potentially' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-3",
+        "word": "ease",
+        "ipa": "/iːz/",
+        "pos": "adj",
+        "meaning": "dễ dàng",
+        "example": "Practice using 'ease' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-4",
+        "word": "compulsory",
+        "ipa": "/kəmˈpʌl.sər.i/",
+        "pos": "adj",
+        "meaning": "bắt buộc",
+        "example": "Practice using 'compulsory' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-5",
+        "word": "intermediate",
+        "ipa": "/ˌɪn.təˈmiː.di.ət/",
+        "pos": "adj",
+        "meaning": "trung cấp, tầm trung",
+        "example": "Practice using 'intermediate' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-6",
+        "word": "array",
+        "ipa": "/əˈrei/",
+        "pos": "n",
+        "meaning": "sự sắp xếp chỉnh tề",
+        "example": "Practice using 'array' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-7",
+        "word": "literacy",
+        "ipa": "/ˈlɪt.ər.ə.si/",
+        "pos": "n",
+        "meaning": "sự biết chữ",
+        "example": "Practice using 'literacy' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-8",
+        "word": "index",
+        "ipa": "/ˈindeks/",
+        "pos": "n",
+        "meaning": "bản chỉ dẫn",
+        "example": "Practice using 'index' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-9",
+        "word": "literary",
+        "ipa": "/ˈlitərəri/",
+        "pos": "n",
+        "meaning": "văn học",
+        "example": "Practice using 'literary' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-10",
+        "word": "extraction",
+        "ipa": "/ɪkˈstræk.ʃən/",
+        "pos": "n",
+        "meaning": "sự trích xuất",
+        "example": "Practice using 'extraction' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-11",
+        "word": "tuition",
+        "ipa": "/tʃuːˈɪʃ.ən/",
+        "pos": "n",
+        "meaning": "dạy học",
+        "example": "Practice using 'tuition' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-12",
+        "word": "foster",
+        "ipa": "/ˈfɒstə(r)/",
+        "pos": "v",
+        "meaning": "khuyến khích",
+        "example": "Practice using 'foster' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-13",
+        "word": "admit",
+        "ipa": "/ədˈmɪt/",
+        "pos": "v",
+        "meaning": "thừa nhận",
+        "example": "Practice using 'admit' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-14",
+        "word": "equivalent",
+        "ipa": "/ɪˈkwɪvələnt/",
+        "pos": "adj",
+        "meaning": "bằng với",
+        "example": "Practice using 'equivalent' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-15",
+        "word": "seminar",
+        "ipa": "/ˈsemɪnɑː(r)/",
+        "pos": "n",
+        "meaning": "lớp riêng",
+        "example": "Practice using 'seminar' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-16",
+        "word": "postpone",
+        "ipa": "/pəˈspəʊn/",
+        "pos": "v",
+        "meaning": "trì hoãn",
+        "example": "Practice using 'postpone' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-17",
+        "word": "attain",
+        "ipa": "/əˈteɪn/",
+        "pos": "v",
+        "meaning": "đạt được",
+        "example": "Practice using 'attain' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-18",
+        "word": "ratio",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "tỉ lệ",
+        "example": "Practice using 'ratio' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-19",
+        "word": "thesis",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "luận văn",
+        "example": "Practice using 'thesis' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-20",
+        "word": "suspension",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "sự đình chỉ",
+        "example": "Practice using 'suspension' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-21",
+        "word": "exclusion",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "loại trừ",
+        "example": "Practice using 'exclusion' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-22",
+        "word": "revision",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "ôn tập lại",
+        "example": "Practice using 'revision' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-23",
+        "word": "guide",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "hướng dẫn",
+        "example": "Practice using 'guide' in an IELTS sentence."
+      },
+      {
+        "id": "vg-39-24",
+        "word": "punch",
+        "ipa": "/.../",
+        "pos": "v",
+        "meaning": "đấm",
+        "example": "Practice using 'punch' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-20-lesson-15-m-i-tr-ng-v-c-c-v-n-li-n-quan",
+    "level": "advanced",
+    "title": "20.Lesson 15_ Môi trường và các vấn đề liên quan",
+    "description": "Từ vựng Nâng cao • 25 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-40-0",
+        "word": "lenient",
+        "ipa": "/.../",
+        "pos": "adj",
+        "meaning": "not strict enough",
+        "example": "Practice using 'lenient' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-1",
+        "word": "terrain",
+        "ipa": "/təˈreɪn/",
+        "pos": "n",
+        "meaning": "địa hình | Trọng âm không bao giờ rơi vào âm /ə/",
+        "example": "Practice using 'terrain' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-2",
+        "word": "summit",
+        "ipa": "/ˈsʌmɪt/",
+        "pos": "n",
+        "meaning": "đỉnh | Tính từ và danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ 1",
+        "example": "Practice using 'summit' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-3",
+        "word": "forecast",
+        "ipa": "/ˈfɔːkɑːst/",
+        "pos": "n",
+        "meaning": "dự báo | Tính từ và danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ 1",
+        "example": "Practice using 'forecast' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-4",
+        "word": "widespread",
+        "ipa": "/ˈwaɪdspred/",
+        "pos": "adj",
+        "meaning": "rộng khắp | Tính từ và danh từ 2 âm tiết thường có trọng âm rơi vào âm tiết thứ 1",
+        "example": "Practice using 'widespread' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-5",
+        "word": "ecological",
+        "ipa": "/ˌiːkəˈlɒdʒɪkl/",
+        "pos": "adj",
+        "meaning": "sinh thái | Trong âm rơi vào âm tiết trước hậu tố “-ical”",
+        "example": "Practice using 'ecological' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-6",
+        "word": "reproduction",
+        "ipa": "/ˌriːprəˈdʌkʃn/",
+        "pos": "n",
+        "meaning": "sự sinh sản | Trong âm rơi vào âm tiết trước hậu tố “-ion”",
+        "example": "Practice using 'reproduction' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-7",
+        "word": "habitat",
+        "ipa": "/ˈhæbɪtæt/",
+        "pos": "n",
+        "meaning": "môi trường sống",
+        "example": "Practice using 'habitat' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-8",
+        "word": "horizontal",
+        "ipa": "/ˌhɒrɪˈzɒntl/",
+        "pos": "adj",
+        "meaning": "nằm ngang | Trường hợp đặc biệt",
+        "example": "Practice using 'horizontal' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-9",
+        "word": "intoxicate",
+        "ipa": "/ɪnˈtɒksɪkeɪt/",
+        "pos": "v",
+        "meaning": "đầu độc | Trong âm rơi vào âm tiết thứ 3 từ dưới lên với từ có hậu tố “-ate”",
+        "example": "Practice using 'intoxicate' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-10",
+        "word": "awareness",
+        "ipa": "/əˈweənəs/",
+        "pos": "n",
+        "meaning": "nhận thức | Hậu tố “-ness” không làm thay đổi trọng âm của động từ gốc \"aware\". Động từ có 2 âm tiết thường có trọng âm rơi vào âm tiết thứ 1",
+        "example": "Practice using 'awareness' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-11",
+        "word": "diminish",
+        "ipa": "/dɪˈmɪnɪʃ/",
+        "pos": "v",
+        "meaning": "giảm bớt",
+        "example": "Practice using 'diminish' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-12",
+        "word": "conversation",
+        "ipa": "/ˌkɒnvəˈseɪʃn/",
+        "pos": "n",
+        "meaning": "cuộc trò chuyện | Trong âm rơi vào âm tiết trước hậu tố “-ion”",
+        "example": "Practice using 'conversation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-13",
+        "word": "ancestor",
+        "ipa": "/ˈænsestə(r)/",
+        "pos": "n",
+        "meaning": "tổ tiên",
+        "example": "Practice using 'ancestor' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-14",
+        "word": "activist",
+        "ipa": "/ˈæktɪvɪst/",
+        "pos": "n",
+        "meaning": "nhà hoạt động",
+        "example": "Practice using 'activist' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-15",
+        "word": "advocate",
+        "ipa": "/ˈædvəkət/",
+        "pos": "v",
+        "meaning": "ủng hộ | Trọng âm không rơi vào âm tiết có âm /ə/",
+        "example": "Practice using 'advocate' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-16",
+        "word": "precede",
+        "ipa": "/prɪˈsiːd/",
+        "pos": "v",
+        "meaning": "đi trước | Động từ có 2 âm tiết thì trọng âm thường rơi vào âm tiết thứ 2",
+        "example": "Practice using 'precede' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-17",
+        "word": "litter",
+        "ipa": "/ˈlɪtə(r)/",
+        "pos": "n",
+        "meaning": "rác thải | Danh từ có 2 âm tiết thì trọng âm thường rơi vào âm tiết thứ 1",
+        "example": "Practice using 'litter' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-18",
+        "word": "dumping",
+        "ipa": "/dʌmpɪŋ/",
+        "pos": "n",
+        "meaning": "việc vứt rác | Hậu tố “-ing” không làm thay đổi trọng âm của danh từ gốc \"dump\"",
+        "example": "Practice using 'dumping' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-19",
+        "word": "marine",
+        "ipa": "/məˈriːn/",
+        "pos": "adj",
+        "meaning": "(thuộc) về biển",
+        "example": "Practice using 'marine' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-20",
+        "word": "monster",
+        "ipa": "/ˈmɒnstə(r)/",
+        "pos": "n",
+        "meaning": "quái vật | Danh từ có 2 âm tiết thì trọng âm thường rơi vào âm tiết thứ 1",
+        "example": "Practice using 'monster' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-21",
+        "word": "advocacy",
+        "ipa": "/ˈædvəkəsi/",
+        "pos": "n",
+        "meaning": "sự ủng hộ | Trường hợp đặc biệt",
+        "example": "Practice using 'advocacy' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-22",
+        "word": "activity",
+        "ipa": "/ækˈtɪvəti/",
+        "pos": "n",
+        "meaning": "hoạt động | Trọng âm thường rơi vào âm tiết ngay trước hậu tố “-ity”",
+        "example": "Practice using 'activity' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-23",
+        "word": "descendant",
+        "ipa": "/dɪˈsendənt/",
+        "pos": "n",
+        "meaning": "hậu duệ",
+        "example": "Practice using 'descendant' in an IELTS sentence."
+      },
+      {
+        "id": "vg-40-24",
+        "word": "discard",
+        "ipa": "/dɪˈskɑːd/",
+        "pos": "v",
+        "meaning": "vứt bỏ | Động từ có 2 âm tiết thì trọng âm thường rơi vào âm tiết thứ 2",
+        "example": "Practice using 'discard' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-21-lesson-16-khoa-h-c-v-c-ng-ngh",
+    "level": "advanced",
+    "title": "21.Lesson 16_ Khoa học và công nghệ",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-41-0",
+        "word": "extensive",
+        "ipa": "/ɪkˈsten.sɪv/",
+        "pos": "adj",
+        "meaning": "rộng lớn",
+        "example": "Practice using 'extensive' in an IELTS sentence."
+      },
+      {
+        "id": "vg-41-1",
+        "word": "simulate",
+        "ipa": "/ˈsimjuleit/",
+        "pos": "v",
+        "meaning": "mô phỏng",
+        "example": "Practice using 'simulate' in an IELTS sentence."
+      },
+      {
+        "id": "vg-41-2",
+        "word": "integrated",
+        "ipa": "/ˈɪn.tɪ.ɡreɪ.tɪd/",
+        "pos": "v",
+        "meaning": "tích hợp",
+        "example": "Practice using 'integrated' in an IELTS sentence."
+      },
+      {
+        "id": "vg-41-3",
+        "word": "innovation",
+        "ipa": "/ˌɪn.əˈveɪ.ʃən/",
+        "pos": "n",
+        "meaning": "sáng kiến",
+        "example": "Practice using 'innovation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-41-4",
+        "word": "fundamentally",
+        "ipa": "/ˌfʌn.dəˈmen.təl.i/",
+        "pos": "adv",
+        "meaning": "về cơ bản",
+        "example": "Practice using 'fundamentally' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-22-lesson-17-ngh-nghi-p-v-kinh-t",
+    "level": "advanced",
+    "title": "22.Lesson 17_ Nghề nghiệp và kinh tế",
+    "description": "Từ vựng Nâng cao • 1 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-42-0",
+        "word": "aristocrats",
+        "ipa": "/.../",
+        "pos": "n",
+        "meaning": "giới quý tộc",
+        "example": "Practice using 'aristocrats' in an IELTS sentence."
+      }
+    ]
+  },
+  {
+    "id": "vocabulary-advanced-23-lesson-18-c-s-h-t-ng",
+    "level": "advanced",
+    "title": "23.Lesson 18_ Cơ sở hạ tầng",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
+    "words": [
+      {
+        "id": "vg-43-0",
+        "word": "infrastructure",
+        "ipa": "/ˈɪn.frə.strʌk.tʃər/",
+        "pos": "n",
+        "meaning": "cơ sở hạ tầng",
+        "example": "Invest in transport and digital infrastructure."
+      },
+      {
+        "id": "vg-43-1",
+        "word": "urbanization",
+        "ipa": "/ˌɜː.bə.naɪˈzeɪ.ʃən/",
+        "pos": "n",
+        "meaning": "đô thị hóa",
+        "example": "Rapid urbanization strains water supplies."
+      },
+      {
+        "id": "vg-43-2",
+        "word": "sustainable",
+        "ipa": "/səˈsteɪ.nə.bəl/",
+        "pos": "adj",
+        "meaning": "bền vững",
+        "example": "Cities aim for sustainable development."
+      },
+      {
+        "id": "vg-43-3",
+        "word": "facility",
+        "ipa": "/fəˈsɪl.ə.ti/",
+        "pos": "n",
+        "meaning": "cơ sở vật chất",
+        "example": "The campus has modern sports facilities."
+      },
+      {
+        "id": "vg-43-4",
+        "word": "upgrade",
+        "ipa": "/ʌpˈɡreɪd/",
+        "pos": "v",
+        "meaning": "nâng cấp",
+        "example": "The city plans to upgrade its power grid."
+      }
+    ]
+  }
+]
