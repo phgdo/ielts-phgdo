@@ -75,10 +75,82 @@
     "id": "vocabulary-basic-2-lesson-2-th-gi-i-t-nhi-n",
     "level": "basic",
     "title": "2. Lesson 2 - thế giới tự nhiên",
-    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "description": "Từ vựng Cơ bản • 14 từ cốt lõi",
     "words": [
       {
         "id": "vg-1-0",
+        "word": "countryside",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Miền quê, nông thôn",
+        "example": "Practice using 'countryside' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-1",
+        "word": "Village",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "làng",
+        "example": "Practice using 'Village' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-2",
+        "word": "Field",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "cánh đồng//đồng",
+        "example": "Practice using 'Field' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-3",
+        "word": "hill",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Đồi",
+        "example": "Practice using 'hill' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-4",
+        "word": "Lake",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Hồ",
+        "example": "Practice using 'Lake' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-5",
+        "word": "River",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dòng sông",
+        "example": "Practice using 'River' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-6",
+        "word": "Forest",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Rừng",
+        "example": "Practice using 'Forest' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-7",
+        "word": "Path",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Con đường",
+        "example": "Practice using 'Path' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-8",
+        "word": "Area",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Khu vực",
+        "example": "Practice using 'Area' in an IELTS sentence."
+      },
+      {
+        "id": "vg-1-9",
         "word": "environment",
         "ipa": "/ɪnˈvaɪ.rən.mənt/",
         "pos": "n",
@@ -86,7 +158,7 @@
         "example": "We must protect the natural environment."
       },
       {
-        "id": "vg-1-1",
+        "id": "vg-1-10",
         "word": "weather",
         "ipa": "/ˈweð.ər/",
         "pos": "n",
@@ -94,7 +166,7 @@
         "example": "The weather is sunny and warm today."
       },
       {
-        "id": "vg-1-2",
+        "id": "vg-1-11",
         "word": "mountain",
         "ipa": "/ˈmaʊn.tɪn/",
         "pos": "n",
@@ -102,7 +174,7 @@
         "example": "We climbed a high mountain last summer."
       },
       {
-        "id": "vg-1-3",
+        "id": "vg-1-12",
         "word": "ocean",
         "ipa": "/ˈəʊ.ʃən/",
         "pos": "n",
@@ -110,15 +182,7 @@
         "example": "Plastic waste harms creatures in the ocean."
       },
       {
-        "id": "vg-1-4",
-        "word": "forest",
-        "ipa": "/ˈfɒr.ɪst/",
-        "pos": "n",
-        "meaning": "rừng",
-        "example": "Tropical forests are home to many animals."
-      },
-      {
-        "id": "vg-1-5",
+        "id": "vg-1-13",
         "word": "wildlife",
         "ipa": "/ˈwaɪld.laɪf/",
         "pos": "n",
@@ -131,10 +195,162 @@
     "id": "vocabulary-basic-4-lesson-3-ho-t-ng-h-ng-ng-y",
     "level": "basic",
     "title": "4. Lesson 3 - Hoạt động hàng ngày",
-    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "description": "Từ vựng Cơ bản • 25 từ cốt lõi",
     "words": [
       {
         "id": "vg-2-0",
+        "word": "Live in a flat//Live in an apartment",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Sống trong một căn hộ",
+        "example": "Practice using 'Live in a flat//Live in an apartment' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-1",
+        "word": "Have an appointment",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Có một buổi gặp mặt",
+        "example": "Practice using 'Have an appointment' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-2",
+        "word": "Study Dutch//learn Dutch",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Học tiếng Hà Lan",
+        "example": "Practice using 'Study Dutch//learn Dutch' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-3",
+        "word": "Have lunch//Eat lunch",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Ăn trưa",
+        "example": "Practice using 'Have lunch//Eat lunch' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-4",
+        "word": "Have a meeting",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Có một buổi họp",
+        "example": "Practice using 'Have a meeting' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-5",
+        "word": "Like waking up early",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Thích dậy sớm",
+        "example": "Practice using 'Like waking up early' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-6",
+        "word": "Work in an office",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Làm ở văn phòng",
+        "example": "Practice using 'Work in an office' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-7",
+        "word": "I usually go to school on foot",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dòng 3: I usually go to school by foot",
+        "example": "Practice using 'I usually go to school on foot' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-8",
+        "word": "In the afternoon, I come home and have dinner",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dòng 5: In the afternoon, I come to home and have dinner",
+        "example": "Practice using 'In the afternoon, I come home and have dinner' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-9",
+        "word": "Do the housework",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Làm việc nhà",
+        "example": "Practice using 'Do the housework' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-10",
+        "word": "Do the gardening",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Làm vườn",
+        "example": "Practice using 'Do the gardening' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-11",
+        "word": "Do the dishes",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Rửa bát",
+        "example": "Practice using 'Do the dishes' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-12",
+        "word": "Do my best",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Làm hết sức mình",
+        "example": "Practice using 'Do my best' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-13",
+        "word": "Do exercises",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Tập thể dục",
+        "example": "Practice using 'Do exercises' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-14",
+        "word": "Make my bed",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dọn giường",
+        "example": "Practice using 'Make my bed' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-15",
+        "word": "Make money",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Kiếm tiền",
+        "example": "Practice using 'Make money' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-16",
+        "word": "Make a phone call",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Gọi điện thoại",
+        "example": "Practice using 'Make a phone call' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-17",
+        "word": "Make a mistake",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Mắc sai lầm",
+        "example": "Practice using 'Make a mistake' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-18",
+        "word": "Make a cake",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Làm bánh",
+        "example": "Practice using 'Make a cake' in an IELTS sentence."
+      },
+      {
+        "id": "vg-2-19",
         "word": "routine",
         "ipa": "/ruːˈtiːn/",
         "pos": "n",
@@ -142,7 +358,7 @@
         "example": "My morning routine starts at 6:30."
       },
       {
-        "id": "vg-2-1",
+        "id": "vg-2-20",
         "word": "housework",
         "ipa": "/ˈhaʊs.wɜːk/",
         "pos": "n",
@@ -150,7 +366,7 @@
         "example": "Everyone should share the housework."
       },
       {
-        "id": "vg-2-2",
+        "id": "vg-2-21",
         "word": "go on a trip",
         "ipa": "/ɡəʊ ɒn ə trɪp/",
         "pos": "vp",
@@ -158,7 +374,7 @@
         "example": "We are going on a trip to Da Nang."
       },
       {
-        "id": "vg-2-3",
+        "id": "vg-2-22",
         "word": "do the laundry",
         "ipa": "/duː ðə ˈlɔːn.dri/",
         "pos": "vp",
@@ -166,7 +382,7 @@
         "example": "I usually do the laundry on Sundays."
       },
       {
-        "id": "vg-2-4",
+        "id": "vg-2-23",
         "word": "commute",
         "ipa": "/kəˈmjuːt/",
         "pos": "v",
@@ -174,7 +390,7 @@
         "example": "He commutes to work by bus."
       },
       {
-        "id": "vg-2-5",
+        "id": "vg-2-24",
         "word": "prepare",
         "ipa": "/prɪˈpeər/",
         "pos": "v",
@@ -187,10 +403,74 @@
     "id": "vocabulary-basic-5-lesson-4-gia-nh",
     "level": "basic",
     "title": "5. Lesson 4 - Gia đình",
-    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "description": "Từ vựng Cơ bản • 14 từ cốt lõi",
     "words": [
       {
         "id": "vg-3-0",
+        "word": "chocolate cake",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Bánh sôcôla",
+        "example": "Practice using 'chocolate cake' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-1",
+        "word": "pasta",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Mì Ý",
+        "example": "Practice using 'pasta' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-2",
+        "word": "tea",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Trà",
+        "example": "Practice using 'tea' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-3",
+        "word": "brunch",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Bữa sáng gộp bữa trưa",
+        "example": "Practice using 'brunch' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-4",
+        "word": "potato",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Khoai tây",
+        "example": "Practice using 'potato' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-5",
+        "word": "fish",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Cá",
+        "example": "Practice using 'fish' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-6",
+        "word": "carrot",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Cà rốt",
+        "example": "Practice using 'carrot' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-7",
+        "word": "steak",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Bít tết",
+        "example": "Practice using 'steak' in an IELTS sentence."
+      },
+      {
+        "id": "vg-3-8",
         "word": "relative",
         "ipa": "/ˈrel.ə.tɪv/",
         "pos": "n",
@@ -198,7 +478,7 @@
         "example": "We visit our relatives at Tet."
       },
       {
-        "id": "vg-3-1",
+        "id": "vg-3-9",
         "word": "generation",
         "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
         "pos": "n",
@@ -206,7 +486,7 @@
         "example": "Three generations live in this house."
       },
       {
-        "id": "vg-3-2",
+        "id": "vg-3-10",
         "word": "breakfast",
         "ipa": "/ˈbrek.fəst/",
         "pos": "n",
@@ -214,7 +494,7 @@
         "example": "Having breakfast gives you energy."
       },
       {
-        "id": "vg-3-3",
+        "id": "vg-3-11",
         "word": "dinner",
         "ipa": "/ˈdɪn.ər/",
         "pos": "n",
@@ -222,7 +502,7 @@
         "example": "Our family has dinner together at 7 p.m."
       },
       {
-        "id": "vg-3-4",
+        "id": "vg-3-12",
         "word": "get on well with",
         "ipa": "/ɡet ɒn wel wɪð/",
         "pos": "vp",
@@ -230,7 +510,7 @@
         "example": "I get on well with my younger sister."
       },
       {
-        "id": "vg-3-5",
+        "id": "vg-3-13",
         "word": "supportive",
         "ipa": "/səˈpɔː.tɪv/",
         "pos": "adj",
@@ -467,10 +747,34 @@
     "id": "vocabulary-basic-13-lesson-9-c-ng-vi-c-v-ng-nghi-p",
     "level": "basic",
     "title": "13. Lesson 9- Công việc và đồng nghiệp",
-    "description": "Từ vựng Cơ bản • 6 từ cốt lõi",
+    "description": "Từ vựng Cơ bản • 9 từ cốt lõi",
     "words": [
       {
         "id": "vg-8-0",
+        "word": "cleaner",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "\"cleans our office\" (lau dọn văn phòng)",
+        "example": "Practice using 'cleaner' in an IELTS sentence."
+      },
+      {
+        "id": "vg-8-1",
+        "word": "chef",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "\"5-star restaurant\" (làm việc ở nhà hàng 5 sao)",
+        "example": "Practice using 'chef' in an IELTS sentence."
+      },
+      {
+        "id": "vg-8-2",
+        "word": "waitress",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "\"brings the food to customers\" (mang đồ ăn tới khách hàng)",
+        "example": "Practice using 'waitress' in an IELTS sentence."
+      },
+      {
+        "id": "vg-8-3",
         "word": "colleague",
         "ipa": "/ˈkɒl.iːɡ/",
         "pos": "n",
@@ -478,7 +782,7 @@
         "example": "My colleagues are very helpful."
       },
       {
-        "id": "vg-8-1",
+        "id": "vg-8-4",
         "word": "salary",
         "ipa": "/ˈsæl.ər.i/",
         "pos": "n",
@@ -486,7 +790,7 @@
         "example": "He gets a good salary at his new job."
       },
       {
-        "id": "vg-8-2",
+        "id": "vg-8-5",
         "word": "deadline",
         "ipa": "/ˈded.laɪn/",
         "pos": "n",
@@ -494,7 +798,7 @@
         "example": "We must meet the project deadline."
       },
       {
-        "id": "vg-8-3",
+        "id": "vg-8-6",
         "word": "experience",
         "ipa": "/ɪkˈspɪə.ri.əns/",
         "pos": "n",
@@ -502,7 +806,7 @@
         "example": "She has five years of teaching experience."
       },
       {
-        "id": "vg-8-4",
+        "id": "vg-8-7",
         "word": "full-time",
         "ipa": "/ˌfʊlˈtaɪm/",
         "pos": "adj",
@@ -510,7 +814,7 @@
         "example": "He works full-time at a bank."
       },
       {
-        "id": "vg-8-5",
+        "id": "vg-8-8",
         "word": "interview",
         "ipa": "/ˈɪn.tə.vjuː/",
         "pos": "n/v",
@@ -579,7 +883,7 @@
     "id": "vocabulary-intermediate-1-lesson-1-ngo-i-h-nh",
     "level": "intermediate",
     "title": "1. Lesson 1_ Ngoại hình",
-    "description": "Từ vựng Trung cấp • 3 từ cốt lõi",
+    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
     "words": [
       {
         "id": "vg-10-0",
@@ -604,6 +908,22 @@
         "pos": "opinion",
         "meaning": "smart",
         "example": "Practice using 'O' in an IELTS sentence."
+      },
+      {
+        "id": "vg-10-3",
+        "word": "eldest (adj)",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Ta có elderly (n,adj)",
+        "example": "Practice using 'eldest (adj)' in an IELTS sentence."
+      },
+      {
+        "id": "vg-10-4",
+        "word": "middle-aged (adj)",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dựa vào gợi ý \"28-year-old\" ở vế sau ta có thể suy luận: age (n)",
+        "example": "Practice using 'middle-aged (adj)' in an IELTS sentence."
       }
     ]
   },
@@ -611,10 +931,50 @@
     "id": "vocabulary-intermediate-2-lesson-2-t-nh-c-ch-v-m-i-quan-h-x-h-i",
     "level": "intermediate",
     "title": "2. Lesson 2_ Tính cách và mối quan hệ xã hội",
-    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "description": "Từ vựng Trung cấp • 9 từ cốt lõi",
     "words": [
       {
         "id": "vg-11-0",
+        "word": "cheerful",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Căn cứ vào cụm \"always laughing and smiling\" (luôn luôn cười)",
+        "example": "Practice using 'cheerful' in an IELTS sentence."
+      },
+      {
+        "id": "vg-11-1",
+        "word": "gentle",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Căn cứ vào cụm \"hardly hurt me\" (gần như không làm đau tôi)",
+        "example": "Practice using 'gentle' in an IELTS sentence."
+      },
+      {
+        "id": "vg-11-2",
+        "word": "reliable",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Căn cứ vào cụm \"can be trusted\" (có thể tin tưởng)",
+        "example": "Practice using 'reliable' in an IELTS sentence."
+      },
+      {
+        "id": "vg-11-3",
+        "word": "amusing",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Căn cứ vào cụm \"funny and giving pleasure\" (hài hước và vui vẻ)",
+        "example": "Practice using 'amusing' in an IELTS sentence."
+      },
+      {
+        "id": "vg-11-4",
+        "word": "comfortable",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Ta có động từ cảm giác \"feel\" đi cùng với tính từ",
+        "example": "Practice using 'comfortable' in an IELTS sentence."
+      },
+      {
+        "id": "vg-11-5",
         "word": "generous",
         "ipa": "/ˈdʒen.ər.əs/",
         "pos": "adj",
@@ -622,15 +982,7 @@
         "example": "She is generous with her time."
       },
       {
-        "id": "vg-11-1",
-        "word": "reliable",
-        "ipa": "/rɪˈlaɪ.ə.bəl/",
-        "pos": "adj",
-        "meaning": "đáng tin cậy",
-        "example": "A reliable friend always keeps promises."
-      },
-      {
-        "id": "vg-11-2",
+        "id": "vg-11-6",
         "word": "ambitious",
         "ipa": "/æmˈbɪʃ.əs/",
         "pos": "adj",
@@ -638,7 +990,7 @@
         "example": "He is ambitious and works very hard."
       },
       {
-        "id": "vg-11-3",
+        "id": "vg-11-7",
         "word": "keep in touch",
         "ipa": "/kiːp ɪn tʌtʃ/",
         "pos": "vp",
@@ -646,7 +998,7 @@
         "example": "We still keep in touch after graduation."
       },
       {
-        "id": "vg-11-4",
+        "id": "vg-11-8",
         "word": "sociable",
         "ipa": "/ˈsəʊ.ʃə.bəl/",
         "pos": "adj",
@@ -979,7 +1331,7 @@
     "id": "vocabulary-intermediate-13-lesson-11-ngh-thu-t-v-th-thao",
     "level": "intermediate",
     "title": "13. Lesson 11_ Nghệ thuật và thể thao",
-    "description": "Từ vựng Trung cấp • 2 từ cốt lõi",
+    "description": "Từ vựng Trung cấp • 3 từ cốt lõi",
     "words": [
       {
         "id": "vg-20-0",
@@ -996,6 +1348,14 @@
         "pos": "n",
         "meaning": "Hoạt",
         "example": "Practice using 'Production' in an IELTS sentence."
+      },
+      {
+        "id": "vg-20-2",
+        "word": "audiences",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Câu đang muốn đề cập tới nhóm khán giả là người da đen",
+        "example": "Practice using 'audiences' in an IELTS sentence."
       }
     ]
   },
@@ -1171,10 +1531,26 @@
     "id": "vocabulary-intermediate-20-lesson-16-a-i-m-n-i-ch-n",
     "level": "intermediate",
     "title": "20. Lesson 16_ Địa điểm, nơi chốn",
-    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "description": "Từ vựng Trung cấp • 7 từ cốt lõi",
     "words": [
       {
         "id": "vg-25-0",
+        "word": "liven",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Cụm từ vựng Liven sth up: Làm cho cái gì đó trở nên sôi động",
+        "example": "Practice using 'liven' in an IELTS sentence."
+      },
+      {
+        "id": "vg-25-1",
+        "word": "visiting",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Câu trúc Be worth doing sth: xứng đáng làm gì",
+        "example": "Practice using 'visiting' in an IELTS sentence."
+      },
+      {
+        "id": "vg-25-2",
         "word": "destination",
         "ipa": "/ˌdes.tɪˈneɪ.ʃən/",
         "pos": "n",
@@ -1182,7 +1558,7 @@
         "example": "Da Lat is a popular tourist destination."
       },
       {
-        "id": "vg-25-1",
+        "id": "vg-25-3",
         "word": "landmark",
         "ipa": "/ˈlænd.mɑːk/",
         "pos": "n",
@@ -1190,7 +1566,7 @@
         "example": "Hoan Kiem Lake is an iconic landmark."
       },
       {
-        "id": "vg-25-2",
+        "id": "vg-25-4",
         "word": "rural",
         "ipa": "/ˈrʊə.rəl/",
         "pos": "adj",
@@ -1198,7 +1574,7 @@
         "example": "Life in rural areas is peaceful."
       },
       {
-        "id": "vg-25-3",
+        "id": "vg-25-5",
         "word": "urban",
         "ipa": "/ˈɜː.bən/",
         "pos": "adj",
@@ -1206,7 +1582,7 @@
         "example": "Urban areas often have better schools."
       },
       {
-        "id": "vg-25-4",
+        "id": "vg-25-6",
         "word": "scenery",
         "ipa": "/ˈsiː.nər.i/",
         "pos": "n",
@@ -1219,10 +1595,18 @@
     "id": "vocabulary-intermediate-21-lesson-17-ph-ng-ti-n-giao-th-ng",
     "level": "intermediate",
     "title": "21. Lesson 17_ Phương tiện giao thông",
-    "description": "Từ vựng Trung cấp • 5 từ cốt lõi",
+    "description": "Từ vựng Trung cấp • 6 từ cốt lõi",
     "words": [
       {
         "id": "vg-26-0",
+        "word": "brake (phanh)",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Dịch nghĩa: To make a vehicle go slower or stop",
+        "example": "Practice using 'brake (phanh)' in an IELTS sentence."
+      },
+      {
+        "id": "vg-26-1",
         "word": "public transport",
         "ipa": "/ˌpʌb.lɪk ˈtræn.spɔːt/",
         "pos": "np",
@@ -1230,7 +1614,7 @@
         "example": "Using public transport reduces emissions."
       },
       {
-        "id": "vg-26-1",
+        "id": "vg-26-2",
         "word": "traffic congestion",
         "ipa": "/ˈtræf.ɪk kənˈdʒes.tʃən/",
         "pos": "np",
@@ -1238,7 +1622,7 @@
         "example": "Traffic congestion is worse at rush hour."
       },
       {
-        "id": "vg-26-2",
+        "id": "vg-26-3",
         "word": "pedestrian",
         "ipa": "/pəˈdes.tri.ən/",
         "pos": "n",
@@ -1246,7 +1630,7 @@
         "example": "Cities need safer lanes for pedestrians."
       },
       {
-        "id": "vg-26-3",
+        "id": "vg-26-4",
         "word": "punctual",
         "ipa": "/ˈpʌŋk.tʃu.əl/",
         "pos": "adj",
@@ -1254,7 +1638,7 @@
         "example": "Japanese trains are famously punctual."
       },
       {
-        "id": "vg-26-4",
+        "id": "vg-26-5",
         "word": "fare",
         "ipa": "/feər/",
         "pos": "n",
@@ -1267,7 +1651,7 @@
     "id": "vocabulary-advanced-2-lesson-2-t-n-i",
     "level": "advanced",
     "title": "2. Lesson 2_ Từ nối",
-    "description": "Từ vựng Nâng cao • 6 từ cốt lõi",
+    "description": "Từ vựng Nâng cao • 10 từ cốt lõi",
     "words": [
       {
         "id": "vg-27-0",
@@ -1316,6 +1700,38 @@
         "pos": "adv",
         "meaning": "bằng cách ấy",
         "example": "Practice using 'Thereby' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-6",
+        "word": "beside",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Chỗ trống (2) theo sau bởi 1 từ \"music\"",
+        "example": "Practice using 'beside' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-7",
+        "word": "Consequently",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Chỗ trống (3) theo sau bởi dấu phẩy và 1 mệnh đề",
+        "example": "Practice using 'Consequently' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-8",
+        "word": "Additionally",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Chỗ trống (6) theo sau bởi dấu phẩy và 1 mệnh đề",
+        "example": "Practice using 'Additionally' in an IELTS sentence."
+      },
+      {
+        "id": "vg-27-9",
+        "word": "Moreover",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "Chỗ trống (7) theo sau bởi dấu phẩy và 1 mệnh đề",
+        "example": "Practice using 'Moreover' in an IELTS sentence."
       }
     ]
   },
@@ -1515,7 +1931,7 @@
     "id": "vocabulary-advanced-7-lesson-6-m-i-quan-h-trong-cu-c-s-ng",
     "level": "advanced",
     "title": "7.Lesson 6_ Mối quan hệ trong cuộc sống",
-    "description": "Từ vựng Nâng cao • 2 từ cốt lõi",
+    "description": "Từ vựng Nâng cao • 5 từ cốt lõi",
     "words": [
       {
         "id": "vg-31-0",
@@ -1532,6 +1948,30 @@
         "pos": "adj",
         "meaning": "tương thích, hòa hợp",
         "example": "Practice using 'compatible' in an IELTS sentence."
+      },
+      {
+        "id": "vg-31-2",
+        "word": "Confrontation",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "d. Ô trống cần 1 danh từ đóng vai trò làm chủ ngữ",
+        "example": "Practice using 'Confrontation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-31-3",
+        "word": "supportive",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "e. Ô trống cần 1 tính từ đứng sau \"were\"",
+        "example": "Practice using 'supportive' in an IELTS sentence."
+      },
+      {
+        "id": "vg-31-4",
+        "word": "preciousness",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "g. Ô trống cần 1 danh từ đứng sau mạo từ \"the\"",
+        "example": "Practice using 'preciousness' in an IELTS sentence."
       }
     ]
   },
@@ -1571,7 +2011,7 @@
     "id": "vocabulary-advanced-10-lesson-8-gi-i-tr",
     "level": "advanced",
     "title": "10.Lesson 8_ Giải trí",
-    "description": "Từ vựng Nâng cao • 6 từ cốt lõi",
+    "description": "Từ vựng Nâng cao • 8 từ cốt lõi",
     "words": [
       {
         "id": "vg-33-0",
@@ -1620,6 +2060,22 @@
         "pos": "nghĩa bóng",
         "meaning": "rạn nứt sâu sắc",
         "example": "Practice using 'deep fissures' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-6",
+        "word": "grocer",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "a. Ô trống cần 1 danh từ chỉ nghề nghiệp đứng sau mạo từ \"a\"",
+        "example": "Practice using 'grocer' in an IELTS sentence."
+      },
+      {
+        "id": "vg-33-7",
+        "word": "nearby",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "c. Ô trống cần 1 trạng từ để bổ nghĩa cho động từ \"parked\"",
+        "example": "Practice using 'nearby' in an IELTS sentence."
       }
     ]
   },
@@ -1627,7 +2083,7 @@
     "id": "vocabulary-advanced-11-lesson-9-v-n-ho-v-du-l-ch",
     "level": "advanced",
     "title": "11.Lesson 9_ Văn hoá và du lịch",
-    "description": "Từ vựng Nâng cao • 2 từ cốt lõi",
+    "description": "Từ vựng Nâng cao • 7 từ cốt lõi",
     "words": [
       {
         "id": "vg-34-0",
@@ -1644,6 +2100,46 @@
         "pos": "n",
         "meaning": "the feeling you have when you want to vomit",
         "example": "Practice using 'nausea' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-2",
+        "word": "diversified",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "a. Ô trống cần 1 động từ ở thể bị động",
+        "example": "Practice using 'diversified' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-3",
+        "word": "congregation",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "b. Ô trống cần 1 danh từ đứng sau mạo từ \"the\"",
+        "example": "Practice using 'congregation' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-4",
+        "word": "preacher",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "c. Ô trống cần 1 danh từ chỉ người đứng sau mạo từ \"an\"",
+        "example": "Practice using 'preacher' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-5",
+        "word": "pastoral",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "d. Ô trống cần 1 tính từ bổ nghĩa cho danh từ \"duties\"",
+        "example": "Practice using 'pastoral' in an IELTS sentence."
+      },
+      {
+        "id": "vg-34-6",
+        "word": "devilish",
+        "ipa": "/.../",
+        "pos": "vocab",
+        "meaning": "e. Ô trống cần 1 tính từ bổ nghĩa cho danh từ \"look\"",
+        "example": "Practice using 'devilish' in an IELTS sentence."
       }
     ]
   },

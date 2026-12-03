@@ -6,7 +6,16 @@ CORPUS_PATH = Path(r"c:\Users\phg\Desktop\IELTS\public\data\full_corpus.json")
 OUT_PATH = Path(r"c:\Users\phg\Desktop\IELTS\src\data\vocab_generated.json")
 
 PAT_FULL = re.compile(r'^([A-Za-z][A-Za-z\s\-\']+?)\s*\(([^)]+)\)\s*(/[^/]+/)?\s*[:\-–]\s*(.+)$')
-PAT_SIMPLE = re.compile(r'^([A-Za-z][A-Za-z\s\-\'/]{1,35})\s*[:\-–=]+>\s*(.+)$')
+PAT_ARROW = re.compile(r'^(.+?)\s*=>\s*(?:\d+\s*)?(.+)$')
+VI_CHARS = set('àáảãạăằắẳẵặâầấẩẫậđèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵÀÁẢÃẠĂẰẮẲẴẶÂẦẤẨẪẬĐÈÉẺẼẸÊỀẾỂỄỆÌÍỈĨỊÒÓỎÕỌÔỒỐỔỖỘƠỜỚỞỠỢÙÚỦŨỤƯỪỨỬỮỰỲÝỶỸỴ')
+
+
+def has_vi(s: str) -> bool:
+    return any(c in VI_CHARS for c in s)
+
+
+def is_clean_en(s: str) -> bool:
+    return bool(re.match(r'^[A-Za-z][A-Za-z\s\-\'/,().]{0,45}$', s)) and not has_vi(s)
 
 # Curated core word lists for lessons whose PDFs/DOCX only had matching tables or fill-in-blanks
 CURATED_SUPPLEMENT = {
@@ -210,10 +219,12 @@ def main():
         words = []
         seen = set()
 
-        # 1) Parse structured lines from docs
+        # 1) Parse structured lines and arrow pairs from docs
         for d in v["docs"]:
             for line in d["text"].splitlines():
-                s = line.strip()
+                s = line.strip().replace('\xa0', ' ')
+                if s.lower().startswith('ví dụ'):
+                    continue
                 m = PAT_FULL.match(s)
                 if m:
                     w = m.group(1).strip()
@@ -221,7 +232,7 @@ def main():
                     ipa = (m.group(3) or "").strip()
                     meaning = m.group(4).strip()
                     key = w.lower()
-                    if key not in seen and len(w) <= 40:
+                    if key not in seen and len(w) <= 45:
                         seen.add(key)
                         words.append({
                             "id": f"vg-{idx}-{len(words)}",
@@ -231,6 +242,32 @@ def main():
                             "meaning": meaning,
                             "example": f"Practice using '{w}' in an IELTS sentence.",
                         })
+                    continue
+
+                ma = PAT_ARROW.match(s)
+                if ma:
+                    left = re.sub(r'^\d+[\.\)]\s*', '', ma.group(1).strip())
+                    right = re.sub(r'^\d+[\.\)]\s*', '', ma.group(2).strip())
+                    if '___' in left or '___' in right or len(left) > 65 or len(right) > 65:
+                        continue
+                    w, meaning = None, None
+                    if is_clean_en(right) and has_vi(left):
+                        w, meaning = right, left
+                    elif is_clean_en(left) and has_vi(right):
+                        w, meaning = left, right
+                    if w and meaning:
+                        w = re.sub(r'\s+', ' ', w).strip(' .,;:')
+                        key = w.lower()
+                        if key not in seen and len(w) >= 2:
+                            seen.add(key)
+                            words.append({
+                                "id": f"vg-{idx}-{len(words)}",
+                                "word": w,
+                                "ipa": "/.../",
+                                "pos": "vocab",
+                                "meaning": meaning,
+                                "example": f"Practice using '{w}' in an IELTS sentence.",
+                            })
 
         # 2) Supplement from curated list if needed
         if v["lesson"] in CURATED_SUPPLEMENT:
