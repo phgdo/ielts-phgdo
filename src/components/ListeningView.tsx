@@ -178,7 +178,7 @@ export const ListeningView: React.FC = () => {
 
           {/* Dictation Items */}
           <div className="mt-5 space-y-5">
-            {part.items.slice(0, 6).map((item, iIdx) => (
+            {part.items.map((item, iIdx) => (
               <div
                 key={iIdx}
                 className="rounded-xl border border-slate-100 p-4 dark:border-slate-800"

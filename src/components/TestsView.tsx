@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Award, Clock, Play, RotateCcw } from 'lucide-react';
 import { MOCK_TESTS } from '../data/tests';
 import { MockTest, UserProgress } from '../types';
+import { CorpusBrowser } from './CorpusBrowser';
 
 interface Props {
   progress: UserProgress;
@@ -204,6 +205,11 @@ export const TestsView: React.FC<Props> = ({ progress, onSaveScore }) => {
           </div>
         </div>
       )}
+
+      <div className="space-y-3 pt-4">
+        <h3 className="text-lg font-bold">Kho đề Mini Test & Final Test gốc (kèm Đáp án)</h3>
+        <CorpusBrowser onlyTests />
+      </div>
     </div>
   );
 };

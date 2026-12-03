@@ -3,6 +3,7 @@ import { Check, ChevronLeft, ChevronRight, Layers, RotateCw, Volume2 } from 'luc
 import { VOCAB_TOPICS } from '../data/vocabulary';
 import { Level, SrsStatus, UserProgress } from '../types';
 import { speakText } from '../utils/speech';
+import { CorpusBrowser } from './CorpusBrowser';
 
 interface Props {
   progress: UserProgress;
@@ -10,6 +11,7 @@ interface Props {
 }
 
 export const VocabularyView: React.FC<Props> = ({ progress, onSetStatus }) => {
+  const [viewMode, setViewMode] = useState<'srs' | 'corpus'>('srs');
   const [levelFilter, setLevelFilter] = useState<'all' | Level>('all');
   const [topicId, setTopicId] = useState(VOCAB_TOPICS[0].id);
   const [mode, setMode] = useState<'flashcard' | 'list'>('flashcard');
@@ -41,7 +43,34 @@ export const VocabularyView: React.FC<Props> = ({ progress, onSetStatus }) => {
   };
 
   return (
-    <div className="grid gap-6 lg:grid-cols-12">
+    <div className="space-y-5">
+      <div className="flex flex-wrap gap-2">
+        <button
+          onClick={() => setViewMode('srs')}
+          className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+            viewMode === 'srs'
+              ? 'bg-emerald-600 text-white'
+              : 'bg-white text-slate-600 dark:bg-slate-900 dark:text-slate-300'
+          }`}
+        >
+          1. Flashcard SRS & Bảng từ
+        </button>
+        <button
+          onClick={() => setViewMode('corpus')}
+          className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+            viewMode === 'corpus'
+              ? 'bg-emerald-600 text-white'
+              : 'bg-white text-slate-600 dark:bg-slate-900 dark:text-slate-300'
+          }`}
+        >
+          2. Toàn bộ 45+ chủ đề & Bài tập gốc
+        </button>
+      </div>
+
+      {viewMode === 'corpus' ? (
+        <CorpusBrowser defaultModule="vocabulary" />
+      ) : (
+        <div className="grid gap-6 lg:grid-cols-12">
       {/* Sidebar Topics */}
       <div className="space-y-4 lg:col-span-4">
         <div className="flex flex-wrap gap-1.5">
@@ -274,6 +303,8 @@ export const VocabularyView: React.FC<Props> = ({ progress, onSetStatus }) => {
           </div>
         )}
       </div>
+    </div>
+      )}
     </div>
   );
 };

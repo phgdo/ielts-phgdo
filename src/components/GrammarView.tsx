@@ -3,6 +3,7 @@ import { AlertTriangle, BookOpen, CheckCircle2, Image as ImageIcon, X, ZoomIn } 
 import { GRAMMAR_LESSONS } from '../data/grammar';
 import mindmapsData from '../data/mindmaps.json';
 import { Level, UserProgress } from '../types';
+import { CorpusBrowser } from './CorpusBrowser';
 
 interface MindmapEntry {
   level: string;
@@ -17,6 +18,7 @@ interface Props {
 }
 
 export const GrammarView: React.FC<Props> = ({ progress, onToggleComplete }) => {
+  const [viewMode, setViewMode] = useState<'condensed' | 'corpus'>('condensed');
   const [levelFilter, setLevelFilter] = useState<'all' | Level>('all');
   const [selectedId, setSelectedId] = useState(GRAMMAR_LESSONS[0].id);
   const [answers, setAnswers] = useState<Record<string, number>>({});
@@ -38,7 +40,34 @@ export const GrammarView: React.FC<Props> = ({ progress, onToggleComplete }) => 
   const isDone = progress.completedLessons.includes(current.id);
 
   return (
-    <div className="grid gap-6 lg:grid-cols-12">
+    <div className="space-y-5">
+      <div className="flex flex-wrap gap-2">
+        <button
+          onClick={() => setViewMode('condensed')}
+          className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+            viewMode === 'condensed'
+              ? 'bg-indigo-600 text-white'
+              : 'bg-white text-slate-600 dark:bg-slate-900 dark:text-slate-300'
+          }`}
+        >
+          1. Thẻ cô đọng & Mind map
+        </button>
+        <button
+          onClick={() => setViewMode('corpus')}
+          className={`rounded-xl px-4 py-2 text-sm font-semibold transition ${
+            viewMode === 'corpus'
+              ? 'bg-indigo-600 text-white'
+              : 'bg-white text-slate-600 dark:bg-slate-900 dark:text-slate-300'
+          }`}
+        >
+          2. Toàn bộ bài tập & Đáp án gốc
+        </button>
+      </div>
+
+      {viewMode === 'corpus' ? (
+        <CorpusBrowser defaultModule="grammar" />
+      ) : (
+        <div className="grid gap-6 lg:grid-cols-12">
       {/* Left Lesson List */}
       <div className="space-y-4 lg:col-span-4">
         <div className="flex flex-wrap gap-1.5">
@@ -284,6 +313,8 @@ export const GrammarView: React.FC<Props> = ({ progress, onToggleComplete }) => 
             onClick={(e) => e.stopPropagation()}
           />
         </div>
+      )}
+    </div>
       )}
     </div>
   );
